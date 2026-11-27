@@ -6,7 +6,7 @@ La entrega incluye código, comandos reproducibles, pruebas, informe, matriz de 
 
 ## Archivos principales
 
-- [Entrega_Aurum_Market.zip](Entrega_Aurum_Market.zip): paquete completo para entregar.
+- Este repositorio, con la carpeta `ENTREGA_AURUM_MARKET`, es la entrega completa. No hace falta subir ni adjuntar un ZIP.
 - [Informe PDF](ENTREGA_AURUM_MARKET/resultados/Informe_Aurum_Market.pdf).
 - [Instalación y reproducción](ENTREGA_AURUM_MARKET/README.md).
 - [Matriz de requisitos](ENTREGA_AURUM_MARKET/docs/MATRIZ_REQUISITOS.md).
@@ -15,11 +15,11 @@ La entrega incluye código, comandos reproducibles, pruebas, informe, matriz de 
 
 ## Validación
 
-18 pruebas superadas, incluidas cuatro de integración. Informe de siete páginas, con comparación de truncamiento y comprobación adicional del coste con orden alternado. Se han recalculado independientemente 288 métricas por consulta y se ha verificado el ZIP contra la carpeta y el manifiesto de hashes.
+18 pruebas superadas, incluidas cuatro de integración. Informe de siete páginas, con comparación de truncamiento y comprobación adicional del coste con orden alternado. Se han recalculado independientemente 288 métricas por consulta. El manifiesto de hashes permite comprobar los archivos directamente en este repositorio.
 
 Se comprueban ingesta idempotente, persistencia, filtros de marca, ANN frente a coseno exacto, calidad de ranking, latencias, duplicados y replay de eventos. La ampliación del truncamiento utiliza exclusivamente desarrollo y conserva los dos CSV ciegos y la configuración de referencia, con verificación SHA-256.
 
-Las pruebas de integración requieren Qdrant. El experimento aislado de truncamiento no lo necesita. Los comandos y sus dependencias están en el README de la entrega; el manifiesto de hashes distribuido cubre los archivos del paquete.
+Las pruebas de integración requieren Qdrant. El experimento aislado de truncamiento no lo necesita. Los comandos y sus dependencias están en el README de la entrega; el manifiesto de hashes cubre sus archivos.
 
 ## Datos y alcance
 
