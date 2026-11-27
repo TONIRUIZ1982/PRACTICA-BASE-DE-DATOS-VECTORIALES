@@ -6,7 +6,7 @@ La entrega incluye código, comandos reproducibles, pruebas, informe, matriz de 
 
 ## Archivos principales
 
-- Este repositorio, con la carpeta `ENTREGA_AURUM_MARKET`, es la entrega completa. No hace falta subir ni adjuntar un ZIP.
+- [Entrega_Aurum_Market.zip](Entrega_Aurum_Market.zip): archivo completo listo para entregar. También se incluye la carpeta `ENTREGA_AURUM_MARKET` para consultar o revisar el proyecto directamente.
 - [Informe PDF](ENTREGA_AURUM_MARKET/resultados/Informe_Aurum_Market.pdf).
 - [Instalación y reproducción](ENTREGA_AURUM_MARKET/README.md).
 - [Matriz de requisitos](ENTREGA_AURUM_MARKET/docs/MATRIZ_REQUISITOS.md).
@@ -15,11 +15,11 @@ La entrega incluye código, comandos reproducibles, pruebas, informe, matriz de 
 
 ## Validación
 
-18 pruebas superadas, incluidas cuatro de integración. Informe de siete páginas, con comparación de truncamiento y comprobación adicional del coste con orden alternado. Se han recalculado independientemente 288 métricas por consulta. El manifiesto de hashes permite comprobar los archivos directamente en este repositorio.
+18 pruebas superadas, incluidas cuatro de integración. Informe de siete páginas, con comparación de truncamiento y comprobación adicional del coste con orden alternado. Se han recalculado independientemente 288 métricas por consulta. El ZIP se ha comprobado contra la carpeta y el manifiesto de hashes.
 
 Se comprueban ingesta idempotente, persistencia, filtros de marca, ANN frente a coseno exacto, calidad de ranking, latencias, duplicados y replay de eventos. La ampliación del truncamiento utiliza exclusivamente desarrollo y conserva los dos CSV ciegos y la configuración de referencia, con verificación SHA-256.
 
-Las pruebas de integración requieren Qdrant. El experimento aislado de truncamiento no lo necesita. Los comandos y sus dependencias están en el README de la entrega; el manifiesto de hashes cubre sus archivos.
+Las pruebas de integración requieren Qdrant. El experimento aislado de truncamiento no lo necesita. Los comandos y sus dependencias están en el README de la entrega; el manifiesto de hashes distribuido dentro del ZIP cubre los archivos del paquete.
 
 ## Datos y alcance
 
