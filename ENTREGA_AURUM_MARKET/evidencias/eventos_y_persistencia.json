@@ -1,0 +1,1062 @@
+{
+  "initial_index": {
+    "seconds": 5.892135232999863,
+    "elapsed_ms": 1929.4692989997202,
+    "attempts": 19,
+    "indexed": 15000,
+    "status": "green",
+    "count": 15000
+  },
+  "passes": [
+    {
+      "pass": 1,
+      "trace": [
+        {
+          "sequence": 1,
+          "operation": "update",
+          "product_id": "B000G3T55M",
+          "total_write_and_visibility_ms": 20.510411999566713,
+          "id_poll": {
+            "elapsed_ms": 5.241417999968689,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.970993999952043,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-001",
+          "record_id": "e1a0e559-6a49-5be5-b617-ec8a4899e975",
+          "version": 2
+        },
+        {
+          "sequence": 2,
+          "operation": "update",
+          "product_id": "B07NV4L2W5",
+          "total_write_and_visibility_ms": 15.53384700036986,
+          "id_poll": {
+            "elapsed_ms": 5.915953999647172,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 3.6040060003870167,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-002",
+          "record_id": "0df8a596-0bc2-5deb-bc84-69b63972f975",
+          "version": 2
+        },
+        {
+          "sequence": 3,
+          "operation": "update",
+          "product_id": "B00BEFAR80",
+          "total_write_and_visibility_ms": 20.79934300036257,
+          "id_poll": {
+            "elapsed_ms": 9.340374999737833,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 4.36657499994908,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-003",
+          "record_id": "f5726a4e-1d31-5c25-b109-2f3fb8aa6567",
+          "version": 2
+        },
+        {
+          "sequence": 4,
+          "operation": "update",
+          "product_id": "B076HKFZ8N",
+          "total_write_and_visibility_ms": 12.310076000176196,
+          "id_poll": {
+            "elapsed_ms": 2.0513409999693977,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.8596570000445354,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-004",
+          "record_id": "35c0c946-4061-50f6-a672-96e62991f53b",
+          "version": 2
+        },
+        {
+          "sequence": 5,
+          "operation": "update",
+          "product_id": "B07JYHSK27",
+          "total_write_and_visibility_ms": 10.063103999527812,
+          "id_poll": {
+            "elapsed_ms": 1.851297000030172,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.104482000504504,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-005",
+          "record_id": "7b2d843d-0607-54a8-863f-934716fda42e",
+          "version": 2
+        },
+        {
+          "sequence": 6,
+          "operation": "update",
+          "product_id": "B07N379P73",
+          "total_write_and_visibility_ms": 9.879602999717463,
+          "id_poll": {
+            "elapsed_ms": 1.9574210000428138,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.253665999887744,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-006",
+          "record_id": "e28de4d9-bb45-5a32-b163-4484c54f5bcf",
+          "version": 2
+        },
+        {
+          "sequence": 7,
+          "operation": "update",
+          "product_id": "B08JCQP3JW",
+          "total_write_and_visibility_ms": 10.036967000814911,
+          "id_poll": {
+            "elapsed_ms": 1.2931040000694338,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.339910999580752,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-007",
+          "record_id": "1666e8ac-f215-5cbb-90be-e04feeff44a8",
+          "version": 2
+        },
+        {
+          "sequence": 8,
+          "operation": "update",
+          "product_id": "B077FZDNJ2",
+          "total_write_and_visibility_ms": 10.922194999693602,
+          "id_poll": {
+            "elapsed_ms": 1.6109079997477238,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.0254569999451633,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-008",
+          "record_id": "e5a3a7fb-8fb3-5e91-9c54-814075d63ee6",
+          "version": 2
+        },
+        {
+          "sequence": 9,
+          "operation": "delete",
+          "product_id": "B081JP8CC6",
+          "total_write_and_visibility_ms": 5.192448999878252,
+          "id_poll": {
+            "elapsed_ms": 1.303516000007221,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.8244430002596346,
+            "attempts": 1
+          },
+          "count": 14999,
+          "event_id": "EVT-009",
+          "record_id": "096e4fea-09d7-54de-b2a4-3e11a4007cfc",
+          "version": 2
+        },
+        {
+          "sequence": 10,
+          "operation": "delete",
+          "product_id": "B07GWRF23V",
+          "total_write_and_visibility_ms": 5.2041999997527455,
+          "id_poll": {
+            "elapsed_ms": 1.3410760002443567,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9446890000835992,
+            "attempts": 1
+          },
+          "count": 14998,
+          "event_id": "EVT-010",
+          "record_id": "addd4d10-3065-535a-b7dc-8191a730c472",
+          "version": 2
+        },
+        {
+          "sequence": 11,
+          "operation": "delete",
+          "product_id": "B07XZBXCNB",
+          "total_write_and_visibility_ms": 6.522124000184704,
+          "id_poll": {
+            "elapsed_ms": 1.5051039999889326,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.7927770004462218,
+            "attempts": 1
+          },
+          "count": 14997,
+          "event_id": "EVT-011",
+          "record_id": "ece00341-e268-5b10-9210-1758348e1e58",
+          "version": 2
+        },
+        {
+          "sequence": 12,
+          "operation": "delete",
+          "product_id": "B07S7B3SN2",
+          "total_write_and_visibility_ms": 5.333412999789289,
+          "id_poll": {
+            "elapsed_ms": 1.326892000179214,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.987839999856078,
+            "attempts": 1
+          },
+          "count": 14996,
+          "event_id": "EVT-012",
+          "record_id": "1202c20e-88eb-58d9-9247-fa1d3fd0aef2",
+          "version": 2
+        },
+        {
+          "sequence": 13,
+          "operation": "delete",
+          "product_id": "8417441271",
+          "total_write_and_visibility_ms": 4.915659000289452,
+          "id_poll": {
+            "elapsed_ms": 1.223841999490105,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.7601869994905428,
+            "attempts": 1
+          },
+          "count": 14995,
+          "event_id": "EVT-013",
+          "record_id": "5a0bbf29-4e42-5d81-b512-6048b2f5acc1",
+          "version": 2
+        },
+        {
+          "sequence": 14,
+          "operation": "delete",
+          "product_id": "B00JOH9FRO",
+          "total_write_and_visibility_ms": 5.139615000189224,
+          "id_poll": {
+            "elapsed_ms": 1.3198970000303234,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9070569996983977,
+            "attempts": 1
+          },
+          "count": 14994,
+          "event_id": "EVT-014",
+          "record_id": "e8869496-d4ee-59b7-821b-d4141a126312",
+          "version": 2
+        },
+        {
+          "sequence": 15,
+          "operation": "delete",
+          "product_id": "B07RL2XB4V",
+          "total_write_and_visibility_ms": 5.42318800034991,
+          "id_poll": {
+            "elapsed_ms": 1.2696639996647718,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9340040007591597,
+            "attempts": 1
+          },
+          "count": 14993,
+          "event_id": "EVT-015",
+          "record_id": "36f46947-09fe-5bc4-a5b1-aeb32e48d592",
+          "version": 2
+        },
+        {
+          "sequence": 16,
+          "operation": "delete",
+          "product_id": "B01JADTEKE",
+          "total_write_and_visibility_ms": 4.901334999885876,
+          "id_poll": {
+            "elapsed_ms": 1.213154000652139,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.8391249996057013,
+            "attempts": 1
+          },
+          "count": 14992,
+          "event_id": "EVT-016",
+          "record_id": "b74c55ca-eb85-5964-83ba-d79812b95e30",
+          "version": 2
+        },
+        {
+          "sequence": 17,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-001",
+          "total_write_and_visibility_ms": 8.844458000567101,
+          "id_poll": {
+            "elapsed_ms": 1.422055000148248,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.813741999285412,
+            "attempts": 1
+          },
+          "count": 14993,
+          "event_id": "EVT-017",
+          "record_id": "b3eb4062-44fd-5e1a-bbdf-1d5357452d74",
+          "version": 1
+        },
+        {
+          "sequence": 18,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-002",
+          "total_write_and_visibility_ms": 8.915170999898692,
+          "id_poll": {
+            "elapsed_ms": 1.525050999589439,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.8650370002433192,
+            "attempts": 1
+          },
+          "count": 14994,
+          "event_id": "EVT-018",
+          "record_id": "2d8b0e1e-6581-5a9e-9394-6aa93336c7ea",
+          "version": 1
+        },
+        {
+          "sequence": 19,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-003",
+          "total_write_and_visibility_ms": 8.663313999932143,
+          "id_poll": {
+            "elapsed_ms": 1.2176509999335394,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.020155000536761,
+            "attempts": 1
+          },
+          "count": 14995,
+          "event_id": "EVT-019",
+          "record_id": "0ebc5080-c2e5-5840-95e3-3641fcda4d8a",
+          "version": 1
+        },
+        {
+          "sequence": 20,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-004",
+          "total_write_and_visibility_ms": 8.539231000213476,
+          "id_poll": {
+            "elapsed_ms": 1.4077670002734521,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.756695999574731,
+            "attempts": 1
+          },
+          "count": 14996,
+          "event_id": "EVT-020",
+          "record_id": "1663e513-0f31-52d5-a852-4666465c7528",
+          "version": 1
+        },
+        {
+          "sequence": 21,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-005",
+          "total_write_and_visibility_ms": 10.106473999258014,
+          "id_poll": {
+            "elapsed_ms": 1.782483000170032,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.1258599999782746,
+            "attempts": 1
+          },
+          "count": 14997,
+          "event_id": "EVT-021",
+          "record_id": "a1cf14f7-053d-5549-8c50-b8e904ab3f3d",
+          "version": 1
+        },
+        {
+          "sequence": 22,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-006",
+          "total_write_and_visibility_ms": 8.948804999818094,
+          "id_poll": {
+            "elapsed_ms": 1.5054410005177488,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.742105000630545,
+            "attempts": 1
+          },
+          "count": 14998,
+          "event_id": "EVT-022",
+          "record_id": "2fbca47f-ecc8-53ea-9c46-70858c4099db",
+          "version": 1
+        },
+        {
+          "sequence": 23,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-007",
+          "total_write_and_visibility_ms": 9.314627000094333,
+          "id_poll": {
+            "elapsed_ms": 1.4108029999988503,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.3595060001753154,
+            "attempts": 1
+          },
+          "count": 14999,
+          "event_id": "EVT-023",
+          "record_id": "9c1882af-6c6d-50a4-a1d1-f068f086b38b",
+          "version": 1
+        },
+        {
+          "sequence": 24,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-008",
+          "total_write_and_visibility_ms": 23.710647999905632,
+          "id_poll": {
+            "elapsed_ms": 3.546181000274373,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 11.379929999748128,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-024",
+          "record_id": "fa42da6f-d75f-52b3-884e-f19e39f81ab7",
+          "version": 1
+        }
+      ],
+      "snapshot": {
+        "count": 15000,
+        "sha256": "2491a0cc617575ab2506e23c9591087ed986b3a8b5fce32c7a93410b4b7cd192",
+        "indexed_vectors_count": 15000,
+        "status": "green",
+        "config": {
+          "params": {
+            "vectors": {
+              "size": 384,
+              "distance": "Cosine",
+              "hnsw_config": null,
+              "quantization_config": null,
+              "on_disk": null,
+              "datatype": null,
+              "multivector_config": null
+            },
+            "shard_number": 1,
+            "sharding_method": null,
+            "replication_factor": 1,
+            "write_consistency_factor": 1,
+            "read_fan_out_factor": null,
+            "read_fan_out_delay_ms": null,
+            "on_disk_payload": true,
+            "sparse_vectors": null
+          },
+          "hnsw_config": {
+            "m": 16,
+            "ef_construct": 100,
+            "full_scan_threshold": 10,
+            "max_indexing_threads": 0,
+            "on_disk": false,
+            "payload_m": null,
+            "inline_storage": null
+          },
+          "optimizer_config": {
+            "deleted_threshold": 0.2,
+            "vacuum_min_vector_number": 1000,
+            "default_segment_number": 1,
+            "max_segment_size": null,
+            "memmap_threshold": null,
+            "indexing_threshold": 1,
+            "flush_interval_sec": 5,
+            "max_optimization_threads": null,
+            "prevent_unoptimized": null
+          },
+          "wal_config": {
+            "wal_capacity_mb": 32,
+            "wal_segments_ahead": 0,
+            "wal_retain_closed": 1
+          },
+          "quantization_config": null,
+          "strict_mode_config": null,
+          "metadata": {
+            "activity": "aurum_market",
+            "scope": "official"
+          }
+        }
+      }
+    },
+    {
+      "pass": 2,
+      "trace": [
+        {
+          "sequence": 1,
+          "operation": "update",
+          "product_id": "B000G3T55M",
+          "total_write_and_visibility_ms": 16.375088000131655,
+          "id_poll": {
+            "elapsed_ms": 2.1965799996905844,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 4.457594999621506,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-001",
+          "record_id": "e1a0e559-6a49-5be5-b617-ec8a4899e975",
+          "version": 2
+        },
+        {
+          "sequence": 2,
+          "operation": "update",
+          "product_id": "B07NV4L2W5",
+          "total_write_and_visibility_ms": 14.36538300004031,
+          "id_poll": {
+            "elapsed_ms": 1.8851220002034097,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.679645000171149,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-002",
+          "record_id": "0df8a596-0bc2-5deb-bc84-69b63972f975",
+          "version": 2
+        },
+        {
+          "sequence": 3,
+          "operation": "update",
+          "product_id": "B00BEFAR80",
+          "total_write_and_visibility_ms": 11.75922000038554,
+          "id_poll": {
+            "elapsed_ms": 2.5084290000449982,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.216242000031343,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-003",
+          "record_id": "f5726a4e-1d31-5c25-b109-2f3fb8aa6567",
+          "version": 2
+        },
+        {
+          "sequence": 4,
+          "operation": "update",
+          "product_id": "B076HKFZ8N",
+          "total_write_and_visibility_ms": 10.252445000332955,
+          "id_poll": {
+            "elapsed_ms": 1.8277799999850686,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.413165999314515,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-004",
+          "record_id": "35c0c946-4061-50f6-a672-96e62991f53b",
+          "version": 2
+        },
+        {
+          "sequence": 5,
+          "operation": "update",
+          "product_id": "B07JYHSK27",
+          "total_write_and_visibility_ms": 9.695574999568635,
+          "id_poll": {
+            "elapsed_ms": 1.759905999278999,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.1250749996397644,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-005",
+          "record_id": "7b2d843d-0607-54a8-863f-934716fda42e",
+          "version": 2
+        },
+        {
+          "sequence": 6,
+          "operation": "update",
+          "product_id": "B07N379P73",
+          "total_write_and_visibility_ms": 10.573972000202048,
+          "id_poll": {
+            "elapsed_ms": 1.8332860008740681,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.329273000214016,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-006",
+          "record_id": "e28de4d9-bb45-5a32-b163-4484c54f5bcf",
+          "version": 2
+        },
+        {
+          "sequence": 7,
+          "operation": "update",
+          "product_id": "B08JCQP3JW",
+          "total_write_and_visibility_ms": 9.308405000410858,
+          "id_poll": {
+            "elapsed_ms": 1.5857649996178225,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.229666000857833,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-007",
+          "record_id": "1666e8ac-f215-5cbb-90be-e04feeff44a8",
+          "version": 2
+        },
+        {
+          "sequence": 8,
+          "operation": "update",
+          "product_id": "B077FZDNJ2",
+          "total_write_and_visibility_ms": 8.887811000022339,
+          "id_poll": {
+            "elapsed_ms": 1.4420130000871723,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.030118000220682,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-008",
+          "record_id": "e5a3a7fb-8fb3-5e91-9c54-814075d63ee6",
+          "version": 2
+        },
+        {
+          "sequence": 9,
+          "operation": "delete",
+          "product_id": "B081JP8CC6",
+          "total_write_and_visibility_ms": 6.344766999973217,
+          "id_poll": {
+            "elapsed_ms": 1.389426000059757,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.4966970004243194,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-009",
+          "record_id": "096e4fea-09d7-54de-b2a4-3e11a4007cfc",
+          "version": 2
+        },
+        {
+          "sequence": 10,
+          "operation": "delete",
+          "product_id": "B07GWRF23V",
+          "total_write_and_visibility_ms": 5.205447999287571,
+          "id_poll": {
+            "elapsed_ms": 1.1356519999026204,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.0844170003329054,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-010",
+          "record_id": "addd4d10-3065-535a-b7dc-8191a730c472",
+          "version": 2
+        },
+        {
+          "sequence": 11,
+          "operation": "delete",
+          "product_id": "B07XZBXCNB",
+          "total_write_and_visibility_ms": 5.312719000357902,
+          "id_poll": {
+            "elapsed_ms": 1.309223000134807,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.137327000127698,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-011",
+          "record_id": "ece00341-e268-5b10-9210-1758348e1e58",
+          "version": 2
+        },
+        {
+          "sequence": 12,
+          "operation": "delete",
+          "product_id": "B07S7B3SN2",
+          "total_write_and_visibility_ms": 5.089997000141011,
+          "id_poll": {
+            "elapsed_ms": 1.2564270000439137,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9329739998283912,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-012",
+          "record_id": "1202c20e-88eb-58d9-9247-fa1d3fd0aef2",
+          "version": 2
+        },
+        {
+          "sequence": 13,
+          "operation": "delete",
+          "product_id": "8417441271",
+          "total_write_and_visibility_ms": 5.4461509998873225,
+          "id_poll": {
+            "elapsed_ms": 1.4585099997930229,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9908579997718334,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-013",
+          "record_id": "5a0bbf29-4e42-5d81-b512-6048b2f5acc1",
+          "version": 2
+        },
+        {
+          "sequence": 14,
+          "operation": "delete",
+          "product_id": "B00JOH9FRO",
+          "total_write_and_visibility_ms": 5.084312000690261,
+          "id_poll": {
+            "elapsed_ms": 1.2572919995363918,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.844180999796663,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-014",
+          "record_id": "e8869496-d4ee-59b7-821b-d4141a126312",
+          "version": 2
+        },
+        {
+          "sequence": 15,
+          "operation": "delete",
+          "product_id": "B07RL2XB4V",
+          "total_write_and_visibility_ms": 5.196674999751849,
+          "id_poll": {
+            "elapsed_ms": 1.354525000351714,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9776439994529937,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-015",
+          "record_id": "36f46947-09fe-5bc4-a5b1-aeb32e48d592",
+          "version": 2
+        },
+        {
+          "sequence": 16,
+          "operation": "delete",
+          "product_id": "B01JADTEKE",
+          "total_write_and_visibility_ms": 6.287203000283625,
+          "id_poll": {
+            "elapsed_ms": 1.1900889994649333,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.7098239997940254,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-016",
+          "record_id": "b74c55ca-eb85-5964-83ba-d79812b95e30",
+          "version": 2
+        },
+        {
+          "sequence": 17,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-001",
+          "total_write_and_visibility_ms": 9.771770000043034,
+          "id_poll": {
+            "elapsed_ms": 1.9616489998952602,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9184570001016255,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-017",
+          "record_id": "b3eb4062-44fd-5e1a-bbdf-1d5357452d74",
+          "version": 1
+        },
+        {
+          "sequence": 18,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-002",
+          "total_write_and_visibility_ms": 9.23061699995742,
+          "id_poll": {
+            "elapsed_ms": 1.438972999494581,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.310050000232877,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-018",
+          "record_id": "2d8b0e1e-6581-5a9e-9394-6aa93336c7ea",
+          "version": 1
+        },
+        {
+          "sequence": 19,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-003",
+          "total_write_and_visibility_ms": 9.632592999878398,
+          "id_poll": {
+            "elapsed_ms": 1.5383660002044053,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.6697679995777435,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-019",
+          "record_id": "0ebc5080-c2e5-5840-95e3-3641fcda4d8a",
+          "version": 1
+        },
+        {
+          "sequence": 20,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-004",
+          "total_write_and_visibility_ms": 9.428934999959893,
+          "id_poll": {
+            "elapsed_ms": 1.5179950005403953,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.2551629999725264,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-020",
+          "record_id": "1663e513-0f31-52d5-a852-4666465c7528",
+          "version": 1
+        },
+        {
+          "sequence": 21,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-005",
+          "total_write_and_visibility_ms": 8.585674999267212,
+          "id_poll": {
+            "elapsed_ms": 1.5144199996939278,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 1.9555480002964032,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-021",
+          "record_id": "a1cf14f7-053d-5549-8c50-b8e904ab3f3d",
+          "version": 1
+        },
+        {
+          "sequence": 22,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-006",
+          "total_write_and_visibility_ms": 9.844373999840172,
+          "id_poll": {
+            "elapsed_ms": 1.5514890001213644,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.8073009998479392,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-022",
+          "record_id": "2fbca47f-ecc8-53ea-9c46-70858c4099db",
+          "version": 1
+        },
+        {
+          "sequence": 23,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-007",
+          "total_write_and_visibility_ms": 13.791582000521885,
+          "id_poll": {
+            "elapsed_ms": 3.2255430005534436,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 3.2469640000272193,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-023",
+          "record_id": "9c1882af-6c6d-50a4-a1d1-f068f086b38b",
+          "version": 1
+        },
+        {
+          "sequence": 24,
+          "operation": "upsert",
+          "product_id": "AURUM-NEW-008",
+          "total_write_and_visibility_ms": 23.990895999304485,
+          "id_poll": {
+            "elapsed_ms": 2.801300999635714,
+            "attempts": 1
+          },
+          "vector_poll": {
+            "elapsed_ms": 2.0169749996057362,
+            "attempts": 1
+          },
+          "count": 15000,
+          "event_id": "EVT-024",
+          "record_id": "fa42da6f-d75f-52b3-884e-f19e39f81ab7",
+          "version": 1
+        }
+      ],
+      "snapshot": {
+        "count": 15000,
+        "sha256": "2491a0cc617575ab2506e23c9591087ed986b3a8b5fce32c7a93410b4b7cd192",
+        "indexed_vectors_count": 15000,
+        "status": "green",
+        "config": {
+          "params": {
+            "vectors": {
+              "size": 384,
+              "distance": "Cosine",
+              "hnsw_config": null,
+              "quantization_config": null,
+              "on_disk": null,
+              "datatype": null,
+              "multivector_config": null
+            },
+            "shard_number": 1,
+            "sharding_method": null,
+            "replication_factor": 1,
+            "write_consistency_factor": 1,
+            "read_fan_out_factor": null,
+            "read_fan_out_delay_ms": null,
+            "on_disk_payload": true,
+            "sparse_vectors": null
+          },
+          "hnsw_config": {
+            "m": 16,
+            "ef_construct": 100,
+            "full_scan_threshold": 10,
+            "max_indexing_threads": 0,
+            "on_disk": false,
+            "payload_m": null,
+            "inline_storage": null
+          },
+          "optimizer_config": {
+            "deleted_threshold": 0.2,
+            "vacuum_min_vector_number": 1000,
+            "default_segment_number": 1,
+            "max_segment_size": null,
+            "memmap_threshold": null,
+            "indexing_threshold": 1,
+            "flush_interval_sec": 5,
+            "max_optimization_threads": null,
+            "prevent_unoptimized": null
+          },
+          "wal_config": {
+            "wal_capacity_mb": 32,
+            "wal_segments_ahead": 0,
+            "wal_retain_closed": 1
+          },
+          "quantization_config": null,
+          "strict_mode_config": null,
+          "metadata": {
+            "activity": "aurum_market",
+            "scope": "official"
+          }
+        }
+      }
+    }
+  ],
+  "idempotent": true,
+  "after_restart": {
+    "count": 15000,
+    "sha256": "2491a0cc617575ab2506e23c9591087ed986b3a8b5fce32c7a93410b4b7cd192",
+    "indexed_vectors_count": 15000,
+    "status": "green",
+    "config": {
+      "params": {
+        "vectors": {
+          "size": 384,
+          "distance": "Cosine",
+          "hnsw_config": null,
+          "quantization_config": null,
+          "on_disk": null,
+          "datatype": null,
+          "multivector_config": null
+        },
+        "shard_number": 1,
+        "sharding_method": null,
+        "replication_factor": 1,
+        "write_consistency_factor": 1,
+        "read_fan_out_factor": null,
+        "read_fan_out_delay_ms": null,
+        "on_disk_payload": true,
+        "sparse_vectors": null
+      },
+      "hnsw_config": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10,
+        "max_indexing_threads": 0,
+        "on_disk": false,
+        "payload_m": null,
+        "inline_storage": null
+      },
+      "optimizer_config": {
+        "deleted_threshold": 0.2,
+        "vacuum_min_vector_number": 1000,
+        "default_segment_number": 1,
+        "max_segment_size": null,
+        "memmap_threshold": null,
+        "indexing_threshold": 1,
+        "flush_interval_sec": 5,
+        "max_optimization_threads": null,
+        "prevent_unoptimized": null
+      },
+      "wal_config": {
+        "wal_capacity_mb": 32,
+        "wal_segments_ahead": 0,
+        "wal_retain_closed": 1
+      },
+      "quantization_config": null,
+      "strict_mode_config": null,
+      "metadata": {
+        "activity": "aurum_market",
+        "scope": "official"
+      }
+    }
+  },
+  "restart_verified": true
+}

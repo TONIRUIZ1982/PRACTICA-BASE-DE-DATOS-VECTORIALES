@@ -1,0 +1,126 @@
+{
+  "original_metrics": {
+    "ndcg_at_10": 0.6760567874152279,
+    "recall_at_10": 0.27922845523651973,
+    "mrr_at_10": 0.9166666666666666,
+    "recall_ceiling_at_10": 0.5188024341250148,
+    "latency_p50_ms": 30.966067499775818,
+    "latency_p95_ms": 34.67403700046816,
+    "latency_precomputed_p50_ms": 27.638946499791928,
+    "latency_precomputed_p95_ms": 32.17391204998421,
+    "selected": "hybrid",
+    "comparison": {
+      "bm25": {
+        "ndcg@10": 0.5506143230984405,
+        "recall@10": 0.22632562330142975,
+        "mrr@10": 0.9375
+      },
+      "dense": {
+        "ndcg@10": 0.6490089338493963,
+        "recall@10": 0.2688804698885344,
+        "mrr@10": 0.8958333333333334
+      },
+      "hybrid": {
+        "ndcg@10": 0.6760567874152279,
+        "recall@10": 0.27922845523651973,
+        "mrr@10": 0.9166666666666666
+      }
+    },
+    "queries_development": 8,
+    "relevance_binary": [
+      "E",
+      "S"
+    ],
+    "ann_recall_at_10": 0.975,
+    "duplicate_development": {
+      "rule": "cosine",
+      "threshold": 0.9373696300000001,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "audit_metrics": {
+    "ndcg_at_10": 0.6760567874152279,
+    "recall_at_10": 0.27922845523651973,
+    "mrr_at_10": 0.9166666666666666,
+    "recall_ceiling_at_10": 0.5188024341250148,
+    "latency_p50_ms": 45.997400004125666,
+    "latency_p95_ms": 67.8995650014258,
+    "latency_precomputed_p50_ms": 39.38104999542702,
+    "latency_precomputed_p95_ms": 52.58133998795528,
+    "selected": "hybrid",
+    "comparison": {
+      "bm25": {
+        "ndcg@10": 0.5506143230984405,
+        "recall@10": 0.22632562330142975,
+        "mrr@10": 0.9375
+      },
+      "dense": {
+        "ndcg@10": 0.6365164500342136,
+        "recall@10": 0.2612767832525897,
+        "mrr@10": 0.8958333333333334
+      },
+      "hybrid": {
+        "ndcg@10": 0.6760567874152279,
+        "recall@10": 0.27922845523651973,
+        "mrr@10": 0.9166666666666666
+      }
+    },
+    "queries_development": 8,
+    "relevance_binary": [
+      "E",
+      "S"
+    ],
+    "ann_recall_at_10": 1.0,
+    "duplicate_development": {
+      "rule": "cosine",
+      "threshold": 0.9373696300000001,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "blind_rank_same_position": 97,
+  "blind_rank_total": 120,
+  "duplicate_decisions_and_ids_same": 14,
+  "duplicate_total": 14,
+  "restart_verified": true,
+  "same_replay_fingerprint": true,
+  "independent_state": {
+    "base": {
+      "expected_count": 15000,
+      "actual_count": 15000,
+      "same_ids": true,
+      "payload_or_id_mismatches": [],
+      "invalid_vectors": [],
+      "status": "green",
+      "indexed_vectors_count": 15000
+    },
+    "_events": {
+      "expected_count": 15000,
+      "actual_count": 15000,
+      "same_ids": true,
+      "payload_or_id_mismatches": [],
+      "invalid_vectors": [],
+      "status": "green",
+      "indexed_vectors_count": 15000
+    }
+  },
+  "environment_note": "Original: Linux native Qdrant. Audit: Windows Python + isolated Docker Qdrant. Timings are not a comparative benchmark. Core numerical packages match; local reportlab is 4.4.7 rather than the declared 4.4.9.",
+  "exact_development_rankings_same": true,
+  "blind_top10_membership_matches": 115,
+  "regenerated_report_error_examples": 2,
+  "base_fingerprint_matches_original": true,
+  "event_fingerprint_matches_original": true
+}

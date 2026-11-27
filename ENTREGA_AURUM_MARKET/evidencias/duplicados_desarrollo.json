@@ -1,0 +1,1568 @@
+{
+  "calibration": {
+    "rule": "cosine",
+    "threshold": 0.9373696300000001,
+    "candidate_correct_tp": 7,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "grid": [
+    {
+      "rule": "cosine",
+      "threshold": 0.863695,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 7,
+      "fn": 0,
+      "tn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.86577735,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 6,
+      "fn": 0,
+      "tn": 1,
+      "precision": 0.5384615384615384,
+      "recall": 1.0,
+      "f1": 0.7
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.87383665,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 5,
+      "fn": 0,
+      "tn": 2,
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "f1": 0.7368421052631579
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.880359315,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 4,
+      "fn": 0,
+      "tn": 3,
+      "precision": 0.6363636363636364,
+      "recall": 1.0,
+      "f1": 0.7777777777777778
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.880973615,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 3,
+      "fn": 0,
+      "tn": 4,
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1": 0.8235294117647058
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.884872835,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 2,
+      "fn": 0,
+      "tn": 5,
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1": 0.875
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.895617235,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 1,
+      "fn": 0,
+      "tn": 6,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.9373696300000001,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.9782003800000001,
+      "candidate_correct_tp": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.985018735,
+      "candidate_correct_tp": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.9899908850000001,
+      "candidate_correct_tp": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "f1": 0.7272727272727273
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.99451327,
+      "candidate_correct_tp": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 4,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.42857142857142855,
+      "f1": 0.6
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.99561677,
+      "candidate_correct_tp": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 5,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.99722338,
+      "candidate_correct_tp": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 6,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.14285714285714285,
+      "f1": 0.25
+    },
+    {
+      "rule": "cosine",
+      "threshold": 0.9981029600000001,
+      "candidate_correct_tp": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "tn": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6372584943333333,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 7,
+      "fn": 0,
+      "tn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6375891638333333,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 6,
+      "fn": 0,
+      "tn": 1,
+      "precision": 0.5384615384615384,
+      "recall": 1.0,
+      "f1": 0.7
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6390284366666665,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 5,
+      "fn": 0,
+      "tn": 2,
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "f1": 0.7368421052631579
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6449264299999999,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 4,
+      "fn": 0,
+      "tn": 3,
+      "precision": 0.6363636363636364,
+      "recall": 1.0,
+      "f1": 0.7777777777777778
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6619457911666666,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 3,
+      "fn": 0,
+      "tn": 4,
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1": 0.8235294117647058
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6744677259285714,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 2,
+      "fn": 0,
+      "tn": 5,
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1": 0.875
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.6889799804761905,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 1,
+      "fn": 0,
+      "tn": 6,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.8182980157142856,
+      "candidate_correct_tp": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9391136281428571,
+      "candidate_correct_tp": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9521772407899161,
+      "candidate_correct_tp": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9671033364296675,
+      "candidate_correct_tp": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "f1": 0.7272727272727273
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9761375832826087,
+      "candidate_correct_tp": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 4,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.42857142857142855,
+      "f1": 0.6
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9875160695,
+      "candidate_correct_tp": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 5,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9980563659999999,
+      "candidate_correct_tp": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 6,
+      "tn": 7,
+      "precision": 1.0,
+      "recall": 0.14285714285714285,
+      "f1": 0.25
+    },
+    {
+      "rule": "combined",
+      "threshold": 0.9986720720000001,
+      "candidate_correct_tp": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "tn": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "cases": [
+    {
+      "incoming_id": "DEV-DUP-001",
+      "candidates": [
+        {
+          "product_id": "B000G3T55M",
+          "cosine": 0.9941368,
+          "title_jaccard": 0.75,
+          "same_brand": true,
+          "combined": 0.93339576
+        },
+        {
+          "product_id": "B00MG5Q8TE",
+          "cosine": 0.9908576,
+          "title_jaccard": 0.6153846153846154,
+          "same_brand": true,
+          "combined": 0.8974464738461538
+        },
+        {
+          "product_id": "B07L99PD13",
+          "cosine": 0.9347981,
+          "title_jaccard": 0.29411764705882354,
+          "same_brand": true,
+          "combined": 0.7778880817647058
+        },
+        {
+          "product_id": "B07L98F5QY",
+          "cosine": 0.9310148,
+          "title_jaccard": 0.2222222222222222,
+          "same_brand": true,
+          "combined": 0.7572659155555556
+        },
+        {
+          "product_id": "B07W4SYVG2",
+          "cosine": 0.9188323,
+          "title_jaccard": 0.08333333333333333,
+          "same_brand": true,
+          "combined": 0.7140159433333334
+        },
+        {
+          "product_id": "B07KKX238X",
+          "cosine": 0.91331774,
+          "title_jaccard": 0.13636363636363635,
+          "same_brand": true,
+          "combined": 0.7234133270909091
+        },
+        {
+          "product_id": "B01M3649U6",
+          "cosine": 0.9084594,
+          "title_jaccard": 0.17647058823529413,
+          "same_brand": true,
+          "combined": 0.7300392270588235
+        },
+        {
+          "product_id": "B01M9JV3M7",
+          "cosine": 0.90833706,
+          "title_jaccard": 0.17647058823529413,
+          "same_brand": true,
+          "combined": 0.7299535890588235
+        },
+        {
+          "product_id": "B07KKWM3WC",
+          "cosine": 0.9050566,
+          "title_jaccard": 0.16666666666666666,
+          "same_brand": true,
+          "combined": 0.7252062866666666
+        },
+        {
+          "product_id": "B07W6YJ66C",
+          "cosine": 0.9032603,
+          "title_jaccard": 0.043478260869565216,
+          "same_brand": true,
+          "combined": 0.6931517752173914
+        }
+      ],
+      "label": true,
+      "reference": "B000G3T55M",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B000G3T55M",
+        "cosine": 0.9941368,
+        "title_jaccard": 0.75,
+        "same_brand": true,
+        "combined": 0.93339576
+      }
+    },
+    {
+      "incoming_id": "DEV-DUP-002",
+      "candidates": [
+        {
+          "product_id": "B07NV4L2W5",
+          "cosine": 0.99488974,
+          "title_jaccard": 0.9130434782608695,
+          "same_brand": true,
+          "combined": 0.9746836875652174
+        },
+        {
+          "product_id": "B07PG68NDX",
+          "cosine": 0.98534954,
+          "title_jaccard": 0.8333333333333334,
+          "same_brand": true,
+          "combined": 0.9480780113333334
+        },
+        {
+          "product_id": "B08NP5VCH9",
+          "cosine": 0.929908,
+          "title_jaccard": 0.3125,
+          "same_brand": true,
+          "combined": 0.7790606
+        },
+        {
+          "product_id": "B07TK6R9J8",
+          "cosine": 0.9165678,
+          "title_jaccard": 0.3055555555555556,
+          "same_brand": false,
+          "combined": 0.7179863488888889
+        },
+        {
+          "product_id": "B083QXT1W4",
+          "cosine": 0.91470647,
+          "title_jaccard": 0.23684210526315788,
+          "same_brand": false,
+          "combined": 0.6995050553157894
+        },
+        {
+          "product_id": "B07FPCK5KS",
+          "cosine": 0.9040004,
+          "title_jaccard": 0.1951219512195122,
+          "same_brand": false,
+          "combined": 0.6815807678048781
+        },
+        {
+          "product_id": "B07B2GCJW2",
+          "cosine": 0.8913065,
+          "title_jaccard": 0.175,
+          "same_brand": false,
+          "combined": 0.6676645499999999
+        },
+        {
+          "product_id": "B085SWFHQX",
+          "cosine": 0.89102566,
+          "title_jaccard": 0.2647058823529412,
+          "same_brand": false,
+          "combined": 0.6898944325882352
+        },
+        {
+          "product_id": "B07SLS333W",
+          "cosine": 0.88953614,
+          "title_jaccard": 0.21428571428571427,
+          "same_brand": false,
+          "combined": 0.6762467265714286
+        },
+        {
+          "product_id": "B094XSFYM7",
+          "cosine": 0.88943577,
+          "title_jaccard": 0.23076923076923078,
+          "same_brand": false,
+          "combined": 0.6802973466923077
+        }
+      ],
+      "label": true,
+      "reference": "B07NV4L2W5",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B07NV4L2W5",
+        "cosine": 0.99488974,
+        "title_jaccard": 0.9130434782608695,
+        "same_brand": true,
+        "combined": 0.9746836875652174
+      }
+    },
+    {
+      "incoming_id": "DEV-DUP-003",
+      "candidates": [
+        {
+          "product_id": "B00BEFAR80",
+          "cosine": 0.98584497,
+          "title_jaccard": 0.95,
+          "same_brand": true,
+          "combined": 0.977591479
+        },
+        {
+          "product_id": "B001NM0TQY",
+          "cosine": 0.8971759,
+          "title_jaccard": 0.2,
+          "same_brand": false,
+          "combined": 0.67802313
+        },
+        {
+          "product_id": "B017Z64MJ6",
+          "cosine": 0.8917912,
+          "title_jaccard": 0.1875,
+          "same_brand": true,
+          "combined": 0.72112884
+        },
+        {
+          "product_id": "B07DM2NVWL",
+          "cosine": 0.88951755,
+          "title_jaccard": 0.22580645161290322,
+          "same_brand": true,
+          "combined": 0.7291138979032258
+        },
+        {
+          "product_id": "B00XAD1Y0O",
+          "cosine": 0.87039614,
+          "title_jaccard": 0.09375,
+          "same_brand": false,
+          "combined": 0.632714798
+        },
+        {
+          "product_id": "B07JJPD1YV",
+          "cosine": 0.86185265,
+          "title_jaccard": 0.06060606060606061,
+          "same_brand": false,
+          "combined": 0.6184483701515151
+        },
+        {
+          "product_id": "B09DQ7M25D",
+          "cosine": 0.86169875,
+          "title_jaccard": 0.1891891891891892,
+          "same_brand": false,
+          "combined": 0.6504864222972971
+        },
+        {
+          "product_id": "B096BM9ZN9",
+          "cosine": 0.85838616,
+          "title_jaccard": 0.10256410256410256,
+          "same_brand": false,
+          "combined": 0.6265113376410256
+        },
+        {
+          "product_id": "B09DQ78Y8N",
+          "cosine": 0.8581162,
+          "title_jaccard": 0.19444444444444445,
+          "same_brand": false,
+          "combined": 0.6492924511111111
+        },
+        {
+          "product_id": "B08KRVF7P6",
+          "cosine": 0.8572701,
+          "title_jaccard": 0.07692307692307693,
+          "same_brand": false,
+          "combined": 0.6193198392307693
+        }
+      ],
+      "label": true,
+      "reference": "B00BEFAR80",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B00BEFAR80",
+        "cosine": 0.98584497,
+        "title_jaccard": 0.95,
+        "same_brand": true,
+        "combined": 0.977591479
+      }
+    },
+    {
+      "incoming_id": "DEV-DUP-004",
+      "candidates": [
+        {
+          "product_id": "B076HKFZ8N",
+          "cosine": 0.9963438,
+          "title_jaccard": 1.0,
+          "same_brand": true,
+          "combined": 0.99744066
+        },
+        {
+          "product_id": "B08BJPC3SJ",
+          "cosine": 0.903242,
+          "title_jaccard": 0.1,
+          "same_brand": true,
+          "combined": 0.7072694
+        },
+        {
+          "product_id": "B010A0T2WQ",
+          "cosine": 0.8950578,
+          "title_jaccard": 0.14285714285714285,
+          "same_brand": true,
+          "combined": 0.7122547457142857
+        },
+        {
+          "product_id": "B07RNNKQTX",
+          "cosine": 0.8884547,
+          "title_jaccard": 0.045454545454545456,
+          "same_brand": true,
+          "combined": 0.6832819263636364
+        },
+        {
+          "product_id": "B010CT4OCS",
+          "cosine": 0.8867954,
+          "title_jaccard": 0.08333333333333333,
+          "same_brand": true,
+          "combined": 0.6915901133333334
+        },
+        {
+          "product_id": "B07R1D22XT",
+          "cosine": 0.8808807,
+          "title_jaccard": 0.11428571428571428,
+          "same_brand": false,
+          "combined": 0.6451879185714285
+        },
+        {
+          "product_id": "B07T7WFRXS",
+          "cosine": 0.8780758,
+          "title_jaccard": 0.17391304347826086,
+          "same_brand": false,
+          "combined": 0.6581313208695652
+        },
+        {
+          "product_id": "B07Y8LQP76",
+          "cosine": 0.8750895,
+          "title_jaccard": 0.1,
+          "same_brand": false,
+          "combined": 0.63756265
+        },
+        {
+          "product_id": "B06X94NW8G",
+          "cosine": 0.8750184,
+          "title_jaccard": 0.10526315789473684,
+          "same_brand": false,
+          "combined": 0.6388286694736841
+        },
+        {
+          "product_id": "B005STYME8",
+          "cosine": 0.87498724,
+          "title_jaccard": 0.0967741935483871,
+          "same_brand": false,
+          "combined": 0.6366846163870967
+        }
+      ],
+      "label": true,
+      "reference": "B076HKFZ8N",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B076HKFZ8N",
+        "cosine": 0.9963438,
+        "title_jaccard": 1.0,
+        "same_brand": true,
+        "combined": 0.99744066
+      }
+    },
+    {
+      "incoming_id": "DEV-DUP-005",
+      "candidates": [
+        {
+          "product_id": "B07JYHSK27",
+          "cosine": 0.9841925,
+          "title_jaccard": 0.8823529411764706,
+          "same_brand": true,
+          "combined": 0.9595229852941176
+        },
+        {
+          "product_id": "B07TL1DKJ7",
+          "cosine": 0.8700242,
+          "title_jaccard": 0.06896551724137931,
+          "same_brand": false,
+          "combined": 0.6262583193103448
+        },
+        {
+          "product_id": "B0814SWDBK",
+          "cosine": 0.8680407,
+          "title_jaccard": 0.06666666666666667,
+          "same_brand": false,
+          "combined": 0.6242951566666667
+        },
+        {
+          "product_id": "B07MTNGW15",
+          "cosine": 0.8651645,
+          "title_jaccard": 0.06896551724137931,
+          "same_brand": false,
+          "combined": 0.6228565293103449
+        },
+        {
+          "product_id": "B07ZZHWY4K",
+          "cosine": 0.8623645,
+          "title_jaccard": 0.06451612903225806,
+          "same_brand": false,
+          "combined": 0.6197841822580644
+        },
+        {
+          "product_id": "B01CGKRPKO",
+          "cosine": 0.86195695,
+          "title_jaccard": 0.027777777777777776,
+          "same_brand": false,
+          "combined": 0.6103143094444444
+        },
+        {
+          "product_id": "B003LSU0EY",
+          "cosine": 0.8616924,
+          "title_jaccard": 0.05714285714285714,
+          "same_brand": false,
+          "combined": 0.6174703942857143
+        },
+        {
+          "product_id": "B0066T2GAQ",
+          "cosine": 0.861459,
+          "title_jaccard": 0.03571428571428571,
+          "same_brand": false,
+          "combined": 0.6119498714285714
+        },
+        {
+          "product_id": "B099NG3PPY",
+          "cosine": 0.859596,
+          "title_jaccard": 0.02631578947368421,
+          "same_brand": false,
+          "combined": 0.608296147368421
+        },
+        {
+          "product_id": "B077H8RN63",
+          "cosine": 0.85935533,
+          "title_jaccard": 0.06896551724137931,
+          "same_brand": false,
+          "combined": 0.6187901103103448
+        }
+      ],
+      "label": true,
+      "reference": "B07JYHSK27",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B07JYHSK27",
+        "cosine": 0.9841925,
+        "title_jaccard": 0.8823529411764706,
+        "same_brand": true,
+        "combined": 0.9595229852941176
+      }
+    },
+    {
+      "incoming_id": "DEV-DUP-006",
+      "candidates": [
+        {
+          "product_id": "B07N379P73",
+          "cosine": 0.97220826,
+          "title_jaccard": 0.8571428571428571,
+          "same_brand": true,
+          "combined": 0.9448314962857144
+        },
+        {
+          "product_id": "B097XY6G8Y",
+          "cosine": 0.88665295,
+          "title_jaccard": 0.15384615384615385,
+          "same_brand": false,
+          "combined": 0.6591186034615384
+        },
+        {
+          "product_id": "B076WYMBK3",
+          "cosine": 0.87583375,
+          "title_jaccard": 0.2,
+          "same_brand": false,
+          "combined": 0.663083625
+        },
+        {
+          "product_id": "B07H7DCXBK",
+          "cosine": 0.87384593,
+          "title_jaccard": 0.17391304347826086,
+          "same_brand": false,
+          "combined": 0.6551704118695652
+        },
+        {
+          "product_id": "B077TBJPMK",
+          "cosine": 0.8711296,
+          "title_jaccard": 0.07142857142857142,
+          "same_brand": false,
+          "combined": 0.6276478628571428
+        },
+        {
+          "product_id": "B07PPPNX8C",
+          "cosine": 0.87018454,
+          "title_jaccard": 0.25,
+          "same_brand": false,
+          "combined": 0.671629178
+        },
+        {
+          "product_id": "B07ZL2TM8K",
+          "cosine": 0.8652381,
+          "title_jaccard": 0.10714285714285714,
+          "same_brand": false,
+          "combined": 0.6324523842857143
+        },
+        {
+          "product_id": "B07Y46BNDV",
+          "cosine": 0.8642193,
+          "title_jaccard": 0.1724137931034483,
+          "same_brand": false,
+          "combined": 0.6480569582758621
+        },
+        {
+          "product_id": "B086351QMS",
+          "cosine": 0.86338234,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.6043676379999999
+        },
+        {
+          "product_id": "B07BDQ38J3",
+          "cosine": 0.862069,
+          "title_jaccard": 0.0625,
+          "same_brand": false,
+          "combined": 0.6190732999999999
+        }
+      ],
+      "label": true,
+      "reference": "B07N379P73",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B07N379P73",
+        "cosine": 0.97220826,
+        "title_jaccard": 0.8571428571428571,
+        "same_brand": true,
+        "combined": 0.9448314962857144
+      }
+    },
+    {
+      "incoming_id": "DEV-DUP-007",
+      "candidates": [
+        {
+          "product_id": "B077FZDNJ2",
+          "cosine": 0.99810296,
+          "title_jaccard": 1.0,
+          "same_brand": true,
+          "combined": 0.998672072
+        },
+        {
+          "product_id": "B077D1V7SJ",
+          "cosine": 0.96864533,
+          "title_jaccard": 0.5416666666666666,
+          "same_brand": true,
+          "combined": 0.8634683976666666
+        },
+        {
+          "product_id": "B07X3JP922",
+          "cosine": 0.9217461,
+          "title_jaccard": 0.22580645161290322,
+          "same_brand": false,
+          "combined": 0.7016738829032257
+        },
+        {
+          "product_id": "B07CPR7R2S",
+          "cosine": 0.9190252,
+          "title_jaccard": 0.25806451612903225,
+          "same_brand": false,
+          "combined": 0.707833769032258
+        },
+        {
+          "product_id": "B099NG3PPY",
+          "cosine": 0.91679144,
+          "title_jaccard": 0.2,
+          "same_brand": false,
+          "combined": 0.691754008
+        },
+        {
+          "product_id": "B093HH4QZS",
+          "cosine": 0.9081979,
+          "title_jaccard": 0.3225806451612903,
+          "same_brand": false,
+          "combined": 0.7163836912903225
+        },
+        {
+          "product_id": "B08C4Z1N63",
+          "cosine": 0.90789664,
+          "title_jaccard": 0.24242424242424243,
+          "same_brand": false,
+          "combined": 0.6961337086060606
+        },
+        {
+          "product_id": "B07V4CJLPR",
+          "cosine": 0.90462506,
+          "title_jaccard": 0.21621621621621623,
+          "same_brand": true,
+          "combined": 0.737291596054054
+        },
+        {
+          "product_id": "B07Z9DKGBR",
+          "cosine": 0.9003323,
+          "title_jaccard": 0.1891891891891892,
+          "same_brand": false,
+          "combined": 0.6775299072972972
+        },
+        {
+          "product_id": "B0861374YV",
+          "cosine": 0.8998637,
+          "title_jaccard": 0.17142857142857143,
+          "same_brand": true,
+          "combined": 0.7227617328571428
+        }
+      ],
+      "label": true,
+      "reference": "B077FZDNJ2",
+      "predicted": true,
+      "chosen": {
+        "product_id": "B077FZDNJ2",
+        "cosine": 0.99810296,
+        "title_jaccard": 1.0,
+        "same_brand": true,
+        "combined": 0.998672072
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-001",
+      "candidates": [
+        {
+          "product_id": "B07WPJSVR1",
+          "cosine": 0.863695,
+          "title_jaccard": 0.13333333333333333,
+          "same_brand": false,
+          "combined": 0.6379198333333332
+        },
+        {
+          "product_id": "B086PP7P9L",
+          "cosine": 0.8618767,
+          "title_jaccard": 0.03571428571428571,
+          "same_brand": false,
+          "combined": 0.6122422614285714
+        },
+        {
+          "product_id": "B079CC76X3",
+          "cosine": 0.8598379,
+          "title_jaccard": 0.1111111111111111,
+          "same_brand": false,
+          "combined": 0.6296643077777778
+        },
+        {
+          "product_id": "B07V9FK7TC",
+          "cosine": 0.85831577,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.600821039
+        },
+        {
+          "product_id": "B07Y8FLJS8",
+          "cosine": 0.8578477,
+          "title_jaccard": 0.03125,
+          "same_brand": false,
+          "combined": 0.6083058899999999
+        },
+        {
+          "product_id": "B07D3JFJC6",
+          "cosine": 0.8565595,
+          "title_jaccard": 0.125,
+          "same_brand": false,
+          "combined": 0.63084165
+        },
+        {
+          "product_id": "B075GTVMHD",
+          "cosine": 0.8557316,
+          "title_jaccard": 0.03333333333333333,
+          "same_brand": false,
+          "combined": 0.6073454533333333
+        },
+        {
+          "product_id": "B07H9VF9ZQ",
+          "cosine": 0.8554194,
+          "title_jaccard": 0.041666666666666664,
+          "same_brand": false,
+          "combined": 0.6092102466666667
+        },
+        {
+          "product_id": "B084HCP27N",
+          "cosine": 0.8551838,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.59862866
+        },
+        {
+          "product_id": "B0716KVMX8",
+          "cosine": 0.8545896,
+          "title_jaccard": 0.07142857142857142,
+          "same_brand": false,
+          "combined": 0.6160698628571428
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B07WPJSVR1",
+        "cosine": 0.863695,
+        "title_jaccard": 0.13333333333333333,
+        "same_brand": false,
+        "combined": 0.6379198333333332
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-002",
+      "candidates": [
+        {
+          "product_id": "B08KSVGWYK",
+          "cosine": 0.88870347,
+          "title_jaccard": 0.20833333333333334,
+          "same_brand": false,
+          "combined": 0.6741757623333333
+        },
+        {
+          "product_id": "B075ZQBNSX",
+          "cosine": 0.8768803,
+          "title_jaccard": 0.14285714285714285,
+          "same_brand": false,
+          "combined": 0.6495304957142857
+        },
+        {
+          "product_id": "B08F46H35B",
+          "cosine": 0.87572277,
+          "title_jaccard": 0.10714285714285714,
+          "same_brand": false,
+          "combined": 0.6397916532857143
+        },
+        {
+          "product_id": "B07CXV5JNQ",
+          "cosine": 0.8730874,
+          "title_jaccard": 0.05263157894736842,
+          "same_brand": false,
+          "combined": 0.6243190747368421
+        },
+        {
+          "product_id": "B0053JBKFW",
+          "cosine": 0.8724767,
+          "title_jaccard": 0.0625,
+          "same_brand": false,
+          "combined": 0.62635869
+        },
+        {
+          "product_id": "B07MTY6CRY",
+          "cosine": 0.87206614,
+          "title_jaccard": 0.03571428571428571,
+          "same_brand": false,
+          "combined": 0.6193748694285713
+        },
+        {
+          "product_id": "B07FM91CBH",
+          "cosine": 0.8693659,
+          "title_jaccard": 0.09375,
+          "same_brand": false,
+          "combined": 0.63199363
+        },
+        {
+          "product_id": "B084TT8GH8",
+          "cosine": 0.86794174,
+          "title_jaccard": 0.041666666666666664,
+          "same_brand": false,
+          "combined": 0.6179758846666666
+        },
+        {
+          "product_id": "B07ML3B5C1",
+          "cosine": 0.8662518,
+          "title_jaccard": 0.07692307692307693,
+          "same_brand": false,
+          "combined": 0.6256070292307693
+        },
+        {
+          "product_id": "B0831CX4LK",
+          "cosine": 0.8655261,
+          "title_jaccard": 0.14285714285714285,
+          "same_brand": false,
+          "combined": 0.6415825557142857
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B08KSVGWYK",
+        "cosine": 0.88870347,
+        "title_jaccard": 0.20833333333333334,
+        "same_brand": false,
+        "combined": 0.6741757623333333
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-003",
+      "candidates": [
+        {
+          "product_id": "B06VVVQ72B",
+          "cosine": 0.8810422,
+          "title_jaccard": 0.058823529411764705,
+          "same_brand": false,
+          "combined": 0.631435422352941
+        },
+        {
+          "product_id": "B091264QKM",
+          "cosine": 0.8710226,
+          "title_jaccard": 0.16,
+          "same_brand": false,
+          "combined": 0.6497158199999999
+        },
+        {
+          "product_id": "B085Q5NH21",
+          "cosine": 0.8688252,
+          "title_jaccard": 0.08,
+          "same_brand": false,
+          "combined": 0.62817764
+        },
+        {
+          "product_id": "B07HTB2129",
+          "cosine": 0.86484206,
+          "title_jaccard": 0.10526315789473684,
+          "same_brand": false,
+          "combined": 0.6317052314736841
+        },
+        {
+          "product_id": "B07W7YLRZ3",
+          "cosine": 0.86285925,
+          "title_jaccard": 0.030303030303030304,
+          "same_brand": false,
+          "combined": 0.6115772325757575
+        },
+        {
+          "product_id": "B06XK8KCYF",
+          "cosine": 0.862383,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.6036680999999999
+        },
+        {
+          "product_id": "B07MC2LGV8",
+          "cosine": 0.8620595,
+          "title_jaccard": 0.10344827586206896,
+          "same_brand": false,
+          "combined": 0.6293037189655172
+        },
+        {
+          "product_id": "B099NG3PPY",
+          "cosine": 0.8605622,
+          "title_jaccard": 0.07407407407407407,
+          "same_brand": false,
+          "combined": 0.6209120585185185
+        },
+        {
+          "product_id": "B08V4TTSFG",
+          "cosine": 0.8602058,
+          "title_jaccard": 0.0625,
+          "same_brand": false,
+          "combined": 0.61776906
+        },
+        {
+          "product_id": "B092YMQY8K",
+          "cosine": 0.8592392,
+          "title_jaccard": 0.125,
+          "same_brand": false,
+          "combined": 0.63271744
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B06VVVQ72B",
+        "cosine": 0.8810422,
+        "title_jaccard": 0.058823529411764705,
+        "same_brand": false,
+        "combined": 0.631435422352941
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-004",
+      "candidates": [
+        {
+          "product_id": "B07TKYRQQB",
+          "cosine": 0.8678597,
+          "title_jaccard": 0.058823529411764705,
+          "same_brand": false,
+          "combined": 0.622207672352941
+        },
+        {
+          "product_id": "B06XW99WJ1",
+          "cosine": 0.86669946,
+          "title_jaccard": 0.10714285714285714,
+          "same_brand": false,
+          "combined": 0.6334753362857143
+        },
+        {
+          "product_id": "B000ZJ3KIA",
+          "cosine": 0.8638221,
+          "title_jaccard": 0.0625,
+          "same_brand": false,
+          "combined": 0.62030047
+        },
+        {
+          "product_id": "B082NW9MNF",
+          "cosine": 0.8635992,
+          "title_jaccard": 0.09090909090909091,
+          "same_brand": false,
+          "combined": 0.6272467127272727
+        },
+        {
+          "product_id": "B08N524H9C",
+          "cosine": 0.8630674,
+          "title_jaccard": 0.06666666666666667,
+          "same_brand": false,
+          "combined": 0.6208138466666667
+        },
+        {
+          "product_id": "B096FMQJBS",
+          "cosine": 0.86291885,
+          "title_jaccard": 0.1111111111111111,
+          "same_brand": false,
+          "combined": 0.6318209727777777
+        },
+        {
+          "product_id": "B07Y2WFMXS",
+          "cosine": 0.86275023,
+          "title_jaccard": 0.13333333333333333,
+          "same_brand": false,
+          "combined": 0.6372584943333333
+        },
+        {
+          "product_id": "B083TXK6ZS",
+          "cosine": 0.8618244,
+          "title_jaccard": 0.125,
+          "same_brand": false,
+          "combined": 0.63452708
+        },
+        {
+          "product_id": "B074C6F1T2",
+          "cosine": 0.86113906,
+          "title_jaccard": 0.1111111111111111,
+          "same_brand": false,
+          "combined": 0.6305751197777777
+        },
+        {
+          "product_id": "B0919XH8MH",
+          "cosine": 0.86001515,
+          "title_jaccard": 0.09523809523809523,
+          "same_brand": false,
+          "combined": 0.6258201288095238
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B07TKYRQQB",
+        "cosine": 0.8678597,
+        "title_jaccard": 0.058823529411764705,
+        "same_brand": false,
+        "combined": 0.622207672352941
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-005",
+      "candidates": [
+        {
+          "product_id": "B07ZRJGJV5",
+          "cosine": 0.88090503,
+          "title_jaccard": 0.08333333333333333,
+          "same_brand": false,
+          "combined": 0.6374668543333333
+        },
+        {
+          "product_id": "B07HB81GLJ",
+          "cosine": 0.8794477,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.61561339
+        },
+        {
+          "product_id": "B07BN7PCLD",
+          "cosine": 0.8787672,
+          "title_jaccard": 0.1,
+          "same_brand": false,
+          "combined": 0.6401370399999999
+        },
+        {
+          "product_id": "B07K143FM5",
+          "cosine": 0.8785917,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.6150141899999999
+        },
+        {
+          "product_id": "B06XSHDR1Y",
+          "cosine": 0.87828654,
+          "title_jaccard": 0.0,
+          "same_brand": false,
+          "combined": 0.6148005779999999
+        },
+        {
+          "product_id": "B07Y26BQDC",
+          "cosine": 0.87726665,
+          "title_jaccard": 0.08,
+          "same_brand": false,
+          "combined": 0.634086655
+        },
+        {
+          "product_id": "B07WX6LDLM",
+          "cosine": 0.8726833,
+          "title_jaccard": 0.08,
+          "same_brand": false,
+          "combined": 0.63087831
+        },
+        {
+          "product_id": "B07XQ8WYVN",
+          "cosine": 0.8717113,
+          "title_jaccard": 0.0967741935483871,
+          "same_brand": false,
+          "combined": 0.6343914583870967
+        },
+        {
+          "product_id": "B085CDH4F9",
+          "cosine": 0.8708814,
+          "title_jaccard": 0.04,
+          "same_brand": false,
+          "combined": 0.61961698
+        },
+        {
+          "product_id": "B08K2SPJ72",
+          "cosine": 0.8703865,
+          "title_jaccard": 0.12,
+          "same_brand": false,
+          "combined": 0.63927055
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B07ZRJGJV5",
+        "cosine": 0.88090503,
+        "title_jaccard": 0.08333333333333333,
+        "same_brand": false,
+        "combined": 0.6374668543333333
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-006",
+      "candidates": [
+        {
+          "product_id": "B07QVFFV5P",
+          "cosine": 0.8798136,
+          "title_jaccard": 0.19047619047619047,
+          "same_brand": false,
+          "combined": 0.6634885676190476
+        },
+        {
+          "product_id": "B07VVXRBSZ",
+          "cosine": 0.8789084,
+          "title_jaccard": 0.23809523809523808,
+          "same_brand": false,
+          "combined": 0.6747596895238095
+        },
+        {
+          "product_id": "B08CB757ZX",
+          "cosine": 0.87483275,
+          "title_jaccard": 0.12,
+          "same_brand": false,
+          "combined": 0.642382925
+        },
+        {
+          "product_id": "B01H8LCON4",
+          "cosine": 0.8702997,
+          "title_jaccard": 0.07407407407407407,
+          "same_brand": false,
+          "combined": 0.6277283085185185
+        },
+        {
+          "product_id": "B07D27FBGK",
+          "cosine": 0.8700601,
+          "title_jaccard": 0.09523809523809523,
+          "same_brand": false,
+          "combined": 0.6328515938095238
+        },
+        {
+          "product_id": "B07T8TL5WB",
+          "cosine": 0.869956,
+          "title_jaccard": 0.15,
+          "same_brand": false,
+          "combined": 0.6464691999999999
+        },
+        {
+          "product_id": "B09C1N9DJF",
+          "cosine": 0.8695883,
+          "title_jaccard": 0.10526315789473684,
+          "same_brand": false,
+          "combined": 0.6350275994736841
+        },
+        {
+          "product_id": "B082MBLNNY",
+          "cosine": 0.8693539,
+          "title_jaccard": 0.10526315789473684,
+          "same_brand": false,
+          "combined": 0.6348635194736841
+        },
+        {
+          "product_id": "B082FNGCMM",
+          "cosine": 0.86747897,
+          "title_jaccard": 0.047619047619047616,
+          "same_brand": false,
+          "combined": 0.6191400409047618
+        },
+        {
+          "product_id": "B0773KPBB1",
+          "cosine": 0.86666244,
+          "title_jaccard": 0.06666666666666667,
+          "same_brand": false,
+          "combined": 0.6233303746666667
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B07QVFFV5P",
+        "cosine": 0.8798136,
+        "title_jaccard": 0.19047619047619047,
+        "same_brand": false,
+        "combined": 0.6634885676190476
+      }
+    },
+    {
+      "incoming_id": "DEV-NEW-007",
+      "candidates": [
+        {
+          "product_id": "B07F3YMKCL",
+          "cosine": 0.902531,
+          "title_jaccard": 0.2857142857142857,
+          "same_brand": false,
+          "combined": 0.7032002714285713
+        },
+        {
+          "product_id": "B0795CJTM4",
+          "cosine": 0.8926303,
+          "title_jaccard": 0.10344827586206896,
+          "same_brand": false,
+          "combined": 0.6507032789655172
+        },
+        {
+          "product_id": "B07VZLJTDJ",
+          "cosine": 0.88327086,
+          "title_jaccard": 0.25925925925925924,
+          "same_brand": false,
+          "combined": 0.6831044168148147
+        },
+        {
+          "product_id": "B087CV76YQ",
+          "cosine": 0.87858,
+          "title_jaccard": 0.17857142857142858,
+          "same_brand": false,
+          "combined": 0.659648857142857
+        },
+        {
+          "product_id": "B074P2WVNQ",
+          "cosine": 0.87370443,
+          "title_jaccard": 0.1,
+          "same_brand": false,
+          "combined": 0.636593101
+        },
+        {
+          "product_id": "B01AQ33EK8",
+          "cosine": 0.873399,
+          "title_jaccard": 0.08695652173913043,
+          "same_brand": false,
+          "combined": 0.6331184304347826
+        },
+        {
+          "product_id": "B08NYDXGFS",
+          "cosine": 0.872257,
+          "title_jaccard": 0.1,
+          "same_brand": false,
+          "combined": 0.6355799
+        },
+        {
+          "product_id": "B07PXKMNT7",
+          "cosine": 0.87047,
+          "title_jaccard": 0.06451612903225806,
+          "same_brand": false,
+          "combined": 0.6254580322580644
+        },
+        {
+          "product_id": "B08ZHB1XQB",
+          "cosine": 0.8673967,
+          "title_jaccard": 0.1111111111111111,
+          "same_brand": false,
+          "combined": 0.6349554677777778
+        },
+        {
+          "product_id": "B01KHIM7OG",
+          "cosine": 0.8666147,
+          "title_jaccard": 0.047619047619047616,
+          "same_brand": false,
+          "combined": 0.6185350519047618
+        }
+      ],
+      "label": false,
+      "reference": "",
+      "predicted": false,
+      "chosen": {
+        "product_id": "B07F3YMKCL",
+        "cosine": 0.902531,
+        "title_jaccard": 0.2857142857142857,
+        "same_brand": false,
+        "combined": 0.7032002714285713
+      }
+    }
+  ]
+}

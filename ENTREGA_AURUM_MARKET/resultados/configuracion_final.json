@@ -1,0 +1,57 @@
+{
+  "snapshot": "aurum-market-vector-search-evaluation-v1",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "ccc66d3bcd826f577e26b9a4072cc5fe3a7ad6a3",
+  "weights": "model_qint8_avx512_vnni.onnx",
+  "weights_sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88",
+  "dimension": 384,
+  "max_tokens": 96,
+  "passage": "title + brand + color + text[:360]; prefijo passage:",
+  "query": "prefijo query:",
+  "pooling": "masked mean + L2",
+  "metric": "Cosine",
+  "engine_version": "1.18.2",
+  "engine_url": "http://127.0.0.1:16333",
+  "collection": "aurum_practica_official_r20261126_162348_681553",
+  "engine_mode": "native_loopback",
+  "hnsw": {
+    "m": 16,
+    "ef_construct": 100,
+    "ef_search": 64,
+    "full_scan_threshold_kb": 10,
+    "indexing_threshold_kb": 1
+  },
+  "retrieval": "hybrid",
+  "hybrid": {
+    "lexical_weight": 0.65,
+    "rrf_constant": 60,
+    "candidates": 40
+  },
+  "duplicate": {
+    "rule": "cosine",
+    "threshold": 0.9373696300000001,
+    "candidate_correct_tp": 7,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "qdrant-client": "1.18.0",
+    "rank-bm25": "0.2.2",
+    "onnxruntime": "1.23.2",
+    "tokenizers": "0.22.2",
+    "reportlab": "4.4.9"
+  },
+  "host": {
+    "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "processor": "",
+    "logical_threads": 9,
+    "embedding_threads": 4,
+    "python": "3.12.14"
+  }
+}

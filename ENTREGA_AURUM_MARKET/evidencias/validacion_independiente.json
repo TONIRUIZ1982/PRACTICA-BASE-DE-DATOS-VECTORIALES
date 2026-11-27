@@ -1,0 +1,135 @@
+{
+  "scope": "reference_data_and_metrics_independently_recomputed",
+  "date": "2026-11-27",
+  "reference_hashes": {
+    "resultados/resultados_busqueda.csv": "06c6eb950098613697773bd4c0c32afe850ac4d559d6196a1f653b9151be02d6",
+    "resultados/resultados_duplicados.csv": "5cf8ccd9f1d3091cd88d4ded0413662676dde8b8f473b35064968c72b65b92d5",
+    "resultados/metricas_desarrollo.json": "87de6aefb0278265322b9fb88d3edb2666219ec0b6a489858a8a51f610efc1b4",
+    "resultados/configuracion_final.json": "754363fcf9a8bb8baeaf8964fb57754f5a15357651757e8e55c55657fe726e17",
+    "evidencias/ingesta.json": "b6d9f5200698c5e907a0024f21a822b817a57a833db183cc4b26fa19eb19f3d8",
+    "evidencias/eventos_y_persistencia.json": "6a3dd4ed4ba69e0e5536eba4eb9ca8b66eee74b0d3ec081eccddaa544f5620ee",
+    "evidencias/ranking_desarrollo.json": "74c456d456ba7a55d2d9c28126b9afcbc2a894226eccedab07be9e90cd9f5bd3",
+    "evidencias/duplicados_desarrollo.json": "5a13848b5d79fc59bf469f24b9b7683f2e086cf7d46a05bdd78e71adc44f96b6"
+  },
+  "checks": {
+    "input_hashes": {
+      "altas_desarrollo.csv": true,
+      "altas_evaluacion.csv": true,
+      "catalogo_muestra.csv": true,
+      "catalogo_productos.csv.gz": true,
+      "consultas_desarrollo.csv": true,
+      "consultas_evaluacion.csv": true,
+      "consultas_filtradas.csv": true,
+      "eventos_catalogo.csv": true,
+      "relevancias_desarrollo.csv": true
+    },
+    "catalogue": {
+      "count": 15000,
+      "unique_product_ids": 15000,
+      "unique_record_ids": 15000,
+      "valid_uuids": true
+    },
+    "sample": {
+      "count": 1500,
+      "matches_catalogue": true
+    },
+    "ranking": {
+      "queries": 8,
+      "qrel_query_ids_match": true,
+      "per_query_metrics_match": true,
+      "summary_matches": true,
+      "recomputed_summary": {
+        "bm25": {
+          "ndcg@10": 0.5506143230984405,
+          "recall@10": 0.22632562330142975,
+          "mrr@10": 0.9375
+        },
+        "dense": {
+          "ndcg@10": 0.6490089338493963,
+          "recall@10": 0.2688804698885344,
+          "mrr@10": 0.8958333333333334
+        },
+        "hybrid": {
+          "ndcg@10": 0.6760567874152279,
+          "recall@10": 0.27922845523651973,
+          "mrr@10": 0.9166666666666666
+        }
+      }
+    },
+    "ann": {
+      "recomputed_mean": 0.975,
+      "reported_mean_matches": true,
+      "per_query_matches": true,
+      "numpy_qdrant_exact_overlap": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "latency": {
+      "e2e": {
+        "count": 40,
+        "p50": 30.966067499775818,
+        "p95": 34.67403700046816,
+        "positive_finite": true
+      },
+      "precomputed": {
+        "count": 40,
+        "p50": 27.638946499791928,
+        "p95": 32.17391204998421,
+        "positive_finite": true
+      },
+      "reported_percentiles_match": true
+    },
+    "duplicates": {
+      "counts": {
+        "tp": 7,
+        "tn": 7
+      },
+      "correct_positive_ids": 7,
+      "cases": 14,
+      "reported_counts_match": true
+    },
+    "blind_search": {
+      "rows": 120,
+      "queries": 12,
+      "ids_match": true,
+      "valid": true
+    },
+    "blind_duplicates": {
+      "rows": 14,
+      "unique_ids": 14,
+      "valid": true
+    },
+    "recorded_ingestion": {
+      "sample": {
+        "seconds": 0.7282060580000689,
+        "elapsed_ms": 431.60480200003803,
+        "attempts": 5,
+        "indexed": 1500,
+        "status": "green",
+        "count": 1500
+      },
+      "full_first": {
+        "seconds": 6.460064152999621,
+        "elapsed_ms": 1614.9216559997512,
+        "attempts": 16,
+        "indexed": 15000,
+        "status": "green",
+        "count": 15000
+      },
+      "full_second": {
+        "elapsed_ms": 2174.2338679996465,
+        "attempts": 21,
+        "indexed": 15000,
+        "status": "green",
+        "count": 15000
+      }
+    }
+  }
+}

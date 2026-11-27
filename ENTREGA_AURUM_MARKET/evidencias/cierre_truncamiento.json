@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-27",
+  "scope": "development_truncation_extension",
+  "historical_closure": "cierre_auditoria.json describes the earlier five-page report and 14-test stage",
+  "limits": [
+    64,
+    96,
+    192,
+    384
+  ],
+  "catalogue_size": 15000,
+  "development_queries": 8,
+  "development_qrels": 248,
+  "best_development_limits": {
+    "dense_exact": 384,
+    "hybrid_exact": 96
+  },
+  "reference_configuration_changed": false,
+  "blind_inputs_evaluated": false,
+  "frozen_files": {
+    "resultados/resultados_busqueda.csv": "06c6eb950098613697773bd4c0c32afe850ac4d559d6196a1f653b9151be02d6",
+    "resultados/resultados_duplicados.csv": "5cf8ccd9f1d3091cd88d4ded0413662676dde8b8f473b35064968c72b65b92d5",
+    "resultados/configuracion_final.json": "754363fcf9a8bb8baeaf8964fb57754f5a15357651757e8e55c55657fe726e17",
+    "resultados/metricas_desarrollo.json": "87de6aefb0278265322b9fb88d3edb2666219ec0b6a489858a8a51f610efc1b4"
+  },
+  "tests": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_warning_note": "Expected compatibility warning from intentional unavailable-service case",
+  "independent_metric_values_recomputed": 288,
+  "pdf": {
+    "pages": 7,
+    "text_present_on_all_pages": true,
+    "horizontal_margins_checked": true,
+    "rendered_all_pages": true,
+    "pdf_sha256": "81d68ff09a60aac365f645da0c0f78004b85ad41d47110fe5f885c8b8e1ababf"
+  },
+  "pdf_visual_review": "All final pages inspected; no clipping or overlap",
+  "observed_error_cases_retained": 3,
+  "requirements": 59,
+  "code_sha256": {
+    "src/aurum_market/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/aurum_market/data.py": "587093ad2823264928fe48e47ef2bc86e5b98b49602967b0f23fd53b79f59699",
+    "src/aurum_market/diagnostics.py": "6a51c4530e4acd076c3442fc7f86a9fb95d2cd903f05dc13f96a4c7785d5643c",
+    "src/aurum_market/embeddings.py": "96a8bab9c0777dadb446bf5b285ca12af0068f677139cb4659e7fb7d0621cd67",
+    "src/aurum_market/metrics.py": "4cc7e2eff4c155b535892ab3d8455344d6e8e7514e0ec533a5b8a3e94afb6836",
+    "src/aurum_market/native.py": "0bbfc2deb73cb5f6f12e42816433bb9e1e513e5cbb12f9fdb294e402c6ea3e44",
+    "src/aurum_market/official.py": "38cb56f1f1b703e5ecd82cb228f7fa25a70c5b491ae9d8f2ff448bf1da62f3c2",
+    "src/aurum_market/operations.py": "4ee7a38cc34ff47f5cc0b430c4be28d82244e4de7ad1d6de24c57b4109fdfad9",
+    "src/aurum_market/report_official.py": "bf742ebae43905cf766bef8ce53a51472c60c4492b61c86885d1c33f7ec94eef",
+    "src/aurum_market/report_truncation.py": "913561bae5f24f70c485275315acfa1559b9cd6b666e8d99c95fa9b4ed6942c7",
+    "src/aurum_market/reports.py": "3d3e2880790cc9dd627606fa5675d9e094711462c61b3972246b984ccd477581",
+    "src/aurum_market/store.py": "2000adb90d6a057b7ea84356ac67963d4644028a1bef10c29b6b88518840c992",
+    "src/aurum_market/truncation.py": "8d99f7df008e169ab953f3b80a3c2c6d9892cb8fdc38d88eda25bfc90cc4adee",
+    "scripts/buscar.py": "d0b1afc1c1fbc90480a1f524a1e6ccb7ffda2846d1085d949bb83b349f70c395",
+    "scripts/comparar_truncamiento.py": "35be68f98c855e1e66f69ad0335cb7faafc83b3e6ad015aecbacf587c563e5e3",
+    "scripts/empaquetar.py": "47de2ba6f023b882d9fc1493b0fd6b1e466066645dd7c38091ac2e5dac12ed77",
+    "scripts/preparar_datos.py": "418006cb0b2ffa8cdfc65533c2653ff873856aa3288233bec3435d2781b905d7",
+    "scripts/reproducir.py": "4c8fc07d2437a4ab5a0e469659bb9b05659c201a5e554e6045c7787bd90aead0",
+    "scripts/revisar_coste_truncamiento.py": "9221b82a12e6f6855794b66617fc96b5f36ae59c257effcc929d31b6702f2d13",
+    "scripts/verificar_entrega.py": "1febe82fc5408c0c494993b2838835df16c65346ec7b1451df46499133ee3858",
+    "tests/conftest.py": "27d9d3103b1dcb817348c6a2490d36202d1681e879cdb47abde331240e6d5caa",
+    "tests/test_aurum_official.py": "3e575646a81040a80a97b3ce0999b322561adf3b3febf4a8348faadadb6a0b97",
+    "tests/test_integration.py": "1baeb9533a052061c5cf916d37bd30f4372e93de58026bd0ca3e96859344474a",
+    "tests/test_packaging.py": "160cebcf70bc2e04dcebdce77374e5bdf599cf86a0825eb34dd0dc1ef92c406f",
+    "tests/test_report.py": "fc0cda7c27590a26cf04a60502a939b08070b4fad46819714cf32ba176b36920",
+    "tests/test_truncation.py": "d975c751c7e35b54df07b51b8f623c9d0830ca8fb9b66513276b535d121c7745"
+  },
+  "commands": [
+    "python scripts/comparar_truncamiento.py --data ../data/official --output ../artifacts/truncation_2026-11-27/experiment",
+    "python -m pytest -q --run-integration --qdrant-url http://127.0.0.1:17333",
+    "python -m aurum_market.report_official resultados --evidence evidencias",
+    "python scripts/empaquetar.py --output ../Entrega_Aurum_Market.zip"
+  ],
+  "limits_of_inference": "Development-only comparison; no independent hidden-label score or grade"
+}

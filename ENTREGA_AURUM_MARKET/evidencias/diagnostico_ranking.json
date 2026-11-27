@@ -1,0 +1,62 @@
+[
+  {
+    "query": "base tapizada 160x200 sin patas",
+    "type": "índice candidato",
+    "product": "B00L2IQYWW",
+    "detail": "En exacta, fuera de ANN; puede ser empate cerca del corte."
+  },
+  {
+    "query": "base tapizada 160x200 sin patas",
+    "type": "ranking exacto",
+    "product": "B00T9YBL6K",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "botines marrones mujer tacon medio",
+    "type": "ranking exacto",
+    "product": "B00475B94U",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "convertibles 2 en 1 portátil tactil",
+    "type": "ranking exacto",
+    "product": "B07TCMJQTF",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "cámaras bridge baratas",
+    "type": "ranking exacto",
+    "product": "B00FWVM4RE",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "disfraz halloween talla grande hombre",
+    "type": "ranking exacto",
+    "product": "B07GSVQG2R",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "estantes sin taladro habitacion",
+    "type": "índice candidato",
+    "product": "B06XKKSPGG",
+    "detail": "En exacta, fuera de ANN; puede ser empate cerca del corte."
+  },
+  {
+    "query": "estantes sin taladro habitacion",
+    "type": "ranking exacto",
+    "product": "B00OXNEU5Q",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "funda ipad air 4 sin tapa",
+    "type": "ranking exacto",
+    "product": "B08CXPPSX8",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  },
+  {
+    "query": "lentejas sin gluten",
+    "type": "ranking exacto",
+    "product": "B0046ZFHO4",
+    "detail": "Producto E ausente en el top-10 exacto; ANN no explica esa ausencia."
+  }
+]

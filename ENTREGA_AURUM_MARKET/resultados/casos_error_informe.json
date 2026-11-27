@@ -1,0 +1,23 @@
+[
+  {
+    "query_id": "13357",
+    "query": "base tapizada 160x200 sin patas",
+    "kind": "índice",
+    "detail": "Índice: B00L2IQYWW aparece en ambas referencias exactas, pero no en el top-10 aproximado. Coinciden 9/10 IDs. Revisar ef_search y empates en desarrollo.",
+    "product_id": "B00L2IQYWW"
+  },
+  {
+    "query_id": "33633",
+    "query": "disfraz halloween talla grande hombre",
+    "kind": "representación",
+    "detail": "Representación: primer vecino B004RZL7UG, Wonder - Disfraz de mujer maravilla de halloween para mujer, talla XS (889897_XS). ANN coincide con exacta; nDCG denso 0.086 frente a 0.292 de BM25. Revisar atributos y texto.",
+    "product_id": "B004RZL7UG"
+  },
+  {
+    "query_id": "43240",
+    "query": "funda ipad air 4 sin tapa",
+    "kind": "fusión",
+    "detail": "Fusión: primeros resultados denso/híbrido B092VN3C4H / B08LZYZ1FJ. nDCG denso 0.964 frente a 0.901. La mejora media no es uniforme.",
+    "product_id": "B08LZYZ1FJ"
+  }
+]

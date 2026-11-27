@@ -1,0 +1,154 @@
+{
+  "sample": {
+    "seconds": 0.7282060580000689,
+    "elapsed_ms": 431.60480200003803,
+    "attempts": 5,
+    "indexed": 1500,
+    "status": "green",
+    "count": 1500
+  },
+  "sample_top10": [
+    "B07JHCZ1T4",
+    "B09BQTS4FF",
+    "B01N5T6SL4",
+    "B09874QBSH",
+    "B01A5VQHBY",
+    "B07C2TM76Y",
+    "B01N6Y6G16",
+    "B01AY8BVQY",
+    "B08F7NPNP5",
+    "B07D9M468R"
+  ],
+  "full_first": {
+    "seconds": 6.460064152999621,
+    "elapsed_ms": 1614.9216559997512,
+    "attempts": 16,
+    "indexed": 15000,
+    "status": "green",
+    "count": 15000
+  },
+  "full_second": {
+    "elapsed_ms": 2174.2338679996465,
+    "attempts": 21,
+    "indexed": 15000,
+    "status": "green",
+    "count": 15000
+  },
+  "before": {
+    "count": 15000,
+    "sha256": "e0c351283700d060c307201c2cced6df3717bdd47d8f3a0332eb5f1a36c003a9",
+    "indexed_vectors_count": 15000,
+    "status": "green",
+    "config": {
+      "params": {
+        "vectors": {
+          "size": 384,
+          "distance": "Cosine",
+          "hnsw_config": null,
+          "quantization_config": null,
+          "on_disk": null,
+          "datatype": null,
+          "multivector_config": null
+        },
+        "shard_number": 1,
+        "sharding_method": null,
+        "replication_factor": 1,
+        "write_consistency_factor": 1,
+        "read_fan_out_factor": null,
+        "read_fan_out_delay_ms": null,
+        "on_disk_payload": true,
+        "sparse_vectors": null
+      },
+      "hnsw_config": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10,
+        "max_indexing_threads": 0,
+        "on_disk": false,
+        "payload_m": null,
+        "inline_storage": null
+      },
+      "optimizer_config": {
+        "deleted_threshold": 0.2,
+        "vacuum_min_vector_number": 1000,
+        "default_segment_number": 1,
+        "max_segment_size": null,
+        "memmap_threshold": null,
+        "indexing_threshold": 1,
+        "flush_interval_sec": 5,
+        "max_optimization_threads": null,
+        "prevent_unoptimized": null
+      },
+      "wal_config": {
+        "wal_capacity_mb": 32,
+        "wal_segments_ahead": 0,
+        "wal_retain_closed": 1
+      },
+      "quantization_config": null,
+      "strict_mode_config": null,
+      "metadata": {
+        "activity": "aurum_market",
+        "scope": "official"
+      }
+    }
+  },
+  "after": {
+    "count": 15000,
+    "sha256": "e0c351283700d060c307201c2cced6df3717bdd47d8f3a0332eb5f1a36c003a9",
+    "indexed_vectors_count": 15000,
+    "status": "green",
+    "config": {
+      "params": {
+        "vectors": {
+          "size": 384,
+          "distance": "Cosine",
+          "hnsw_config": null,
+          "quantization_config": null,
+          "on_disk": null,
+          "datatype": null,
+          "multivector_config": null
+        },
+        "shard_number": 1,
+        "sharding_method": null,
+        "replication_factor": 1,
+        "write_consistency_factor": 1,
+        "read_fan_out_factor": null,
+        "read_fan_out_delay_ms": null,
+        "on_disk_payload": true,
+        "sparse_vectors": null
+      },
+      "hnsw_config": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10,
+        "max_indexing_threads": 0,
+        "on_disk": false,
+        "payload_m": null,
+        "inline_storage": null
+      },
+      "optimizer_config": {
+        "deleted_threshold": 0.2,
+        "vacuum_min_vector_number": 1000,
+        "default_segment_number": 1,
+        "max_segment_size": null,
+        "memmap_threshold": null,
+        "indexing_threshold": 1,
+        "flush_interval_sec": 5,
+        "max_optimization_threads": null,
+        "prevent_unoptimized": null
+      },
+      "wal_config": {
+        "wal_capacity_mb": 32,
+        "wal_segments_ahead": 0,
+        "wal_retain_closed": 1
+      },
+      "quantization_config": null,
+      "strict_mode_config": null,
+      "metadata": {
+        "activity": "aurum_market",
+        "scope": "official"
+      }
+    }
+  },
+  "total_seconds": 28.100182997000047
+}

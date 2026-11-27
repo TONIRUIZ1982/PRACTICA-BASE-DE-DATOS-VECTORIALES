@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-27",
+  "scope": "audit_fixes_local_only",
+  "fixed": [
+    "README requirements -r and explicit official entry point",
+    "three observed report cases even when ANN recall is 1",
+    "59 requirement matrix reconciled with actual decisions",
+    "integration and regression tests included",
+    "reconstruction stability and limits documented",
+    "verified allowlist ZIP packager added"
+  ],
+  "clean_environment": true,
+  "installation_requirements": "requirements-official.txt",
+  "reproduction": {
+    "snapshot": "aurum-market-vector-search-evaluation-v1",
+    "verified_inputs": 9,
+    "search_rows": 120,
+    "duplicate_rows": 14,
+    "report_error_cases": 3,
+    "events_per_pass": 24,
+    "replays": 2,
+    "persisted_products": 15000,
+    "replay_sha256": "2491a0cc617575ab2506e23c9591087ed986b3a8b5fce32c7a93410b4b7cd192"
+  },
+  "tests": {
+    "tests": "14",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "5.224"
+  },
+  "test_warning_note": "The intentional unreachable-service test can emit a Qdrant compatibility warning.",
+  "reference_files_unchanged": {
+    "resultados/resultados_busqueda.csv": true,
+    "resultados/resultados_duplicados.csv": true,
+    "resultados/metricas_desarrollo.json": true,
+    "resultados/configuracion_final.json": true,
+    "evidencias/ingesta.json": true,
+    "evidencias/eventos_y_persistencia.json": true,
+    "evidencias/ranking_desarrollo.json": true,
+    "evidencias/duplicados_desarrollo.json": true
+  },
+  "replay_fingerprint_matches_reference": true,
+  "report_cases": {
+    "reference": 3,
+    "no_ann_loss_regression": 3
+  },
+  "pdf": {
+    "delivery": {
+      "pages": 5,
+      "path": "ENTREGA_AURUM_MARKET\\resultados\\Informe_Aurum_Market.pdf"
+    },
+    "clean_run": {
+      "pages": 5,
+      "path": "artifacts\\closure_2026-11-27\\clean_run\\Informe_Aurum_Market.pdf"
+    }
+  },
+  "pdf_visual_review": "Five delivery pages and regression layout reviewed; no clipping or overlap.",
+  "code_sha256": {
+    "src/aurum_market/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/aurum_market/data.py": "587093ad2823264928fe48e47ef2bc86e5b98b49602967b0f23fd53b79f59699",
+    "src/aurum_market/diagnostics.py": "6a51c4530e4acd076c3442fc7f86a9fb95d2cd903f05dc13f96a4c7785d5643c",
+    "src/aurum_market/embeddings.py": "d7b0f6d54ace228c48c0fc8417e34db551a5e9e816d9a7bb0af6d12805a910ea",
+    "src/aurum_market/metrics.py": "4cc7e2eff4c155b535892ab3d8455344d6e8e7514e0ec533a5b8a3e94afb6836",
+    "src/aurum_market/native.py": "0bbfc2deb73cb5f6f12e42816433bb9e1e513e5cbb12f9fdb294e402c6ea3e44",
+    "src/aurum_market/official.py": "38cb56f1f1b703e5ecd82cb228f7fa25a70c5b491ae9d8f2ff448bf1da62f3c2",
+    "src/aurum_market/operations.py": "4ee7a38cc34ff47f5cc0b430c4be28d82244e4de7ad1d6de24c57b4109fdfad9",
+    "src/aurum_market/report_official.py": "36d90b00130c0debac87aa9b7f32150fbceda32bf094abb2f52d1417f61740ff",
+    "src/aurum_market/reports.py": "3d3e2880790cc9dd627606fa5675d9e094711462c61b3972246b984ccd477581",
+    "src/aurum_market/store.py": "2000adb90d6a057b7ea84356ac67963d4644028a1bef10c29b6b88518840c992",
+    "scripts/buscar.py": "d0b1afc1c1fbc90480a1f524a1e6ccb7ffda2846d1085d949bb83b349f70c395",
+    "scripts/empaquetar.py": "47de2ba6f023b882d9fc1493b0fd6b1e466066645dd7c38091ac2e5dac12ed77",
+    "scripts/preparar_datos.py": "418006cb0b2ffa8cdfc65533c2653ff873856aa3288233bec3435d2781b905d7",
+    "scripts/reproducir.py": "cf44d63c624328a842459a12795e065b1244fa7e08d2d6efa901b8e51349cf9c",
+    "scripts/verificar_entrega.py": "5b4a11e39021af2316960233b2e167f3b9694462f822145afe373422b6e7fe3c",
+    "tests/conftest.py": "27d9d3103b1dcb817348c6a2490d36202d1681e879cdb47abde331240e6d5caa",
+    "tests/test_aurum_official.py": "3e575646a81040a80a97b3ce0999b322561adf3b3febf4a8348faadadb6a0b97",
+    "tests/test_integration.py": "1baeb9533a052061c5cf916d37bd30f4372e93de58026bd0ca3e96859344474a",
+    "tests/test_packaging.py": "160cebcf70bc2e04dcebdce77374e5bdf599cf86a0825eb34dd0dc1ef92c406f",
+    "tests/test_report.py": "fc0cda7c27590a26cf04a60502a939b08070b4fad46819714cf32ba176b36920"
+  },
+  "packaging_policy": "SHA256_ENTREGA.txt covers all distributed files except itself; ZIP is independently compared byte-for-byte.",
+  "official_grading": "Not performed: no hidden labels accessed; no grade asserted."
+}

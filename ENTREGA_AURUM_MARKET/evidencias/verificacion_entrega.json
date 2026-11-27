@@ -1,0 +1,11 @@
+{
+  "snapshot": "aurum-market-vector-search-evaluation-v1",
+  "verified_inputs": 9,
+  "search_rows": 120,
+  "duplicate_rows": 14,
+  "report_error_cases": 3,
+  "events_per_pass": 24,
+  "replays": 2,
+  "persisted_products": 15000,
+  "replay_sha256": "2491a0cc617575ab2506e23c9591087ed986b3a8b5fce32c7a93410b4b7cd192"
+}

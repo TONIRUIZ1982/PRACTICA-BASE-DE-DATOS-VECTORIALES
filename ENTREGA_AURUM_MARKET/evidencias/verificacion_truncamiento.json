@@ -1,0 +1,32 @@
+{
+  "development_metric_values_recomputed": 288,
+  "query_count": 8,
+  "qrels_count": 248,
+  "all_checks_passed": true,
+  "frozen_reference_sha256": {
+    "resultados/resultados_busqueda.csv": "06c6eb950098613697773bd4c0c32afe850ac4d559d6196a1f653b9151be02d6",
+    "resultados/resultados_duplicados.csv": "5cf8ccd9f1d3091cd88d4ded0413662676dde8b8f473b35064968c72b65b92d5",
+    "resultados/configuracion_final.json": "754363fcf9a8bb8baeaf8964fb57754f5a15357651757e8e55c55657fe726e17",
+    "resultados/metricas_desarrollo.json": "87de6aefb0278265322b9fb88d3edb2666219ec0b6a489858a8a51f610efc1b4"
+  },
+  "frozen_files_byte_identical": true,
+  "blind_evaluation_executed": false,
+  "comparison_sha256": "01044dbb6e5405baa7160426d8e21cccc67caf01ff65cfe5ad4b41c05940207f",
+  "checks": [
+    "288 per-query metric values",
+    "36 macro averages",
+    "paired deltas and counts",
+    "winner selection",
+    "BM25 invariant",
+    "query vectors invariant",
+    "timing medians",
+    "top-10 unique IDs",
+    "384-token coverage",
+    "four frozen file hashes"
+  ],
+  "interleaved_cost_recheck": {
+    "sha256": "3508ff7e27ee83d31bfb144631beec4b731645034047bb2c31b2c45e75f457a5",
+    "same_document_ids": true,
+    "twelve_samples_and_four_medians_verified": true
+  }
+}

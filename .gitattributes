@@ -1,0 +1,4 @@
+# Preserve the exact bytes covered by the delivery's SHA-256 manifest.
+ENTREGA_AURUM_MARKET/** -text
+*.zip -text
+*.pdf -text

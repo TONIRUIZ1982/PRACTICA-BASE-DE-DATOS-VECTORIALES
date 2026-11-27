@@ -1,0 +1,2434 @@
+[
+  {
+    "query_id": "13357",
+    "query": "base tapizada 160x200 sin patas",
+    "exact_top10": [
+      "B015FMZ4MQ",
+      "B091BWS8VF",
+      "B091BB18QV",
+      "B07S852KTG",
+      "B07S946NHS",
+      "B01MV80F5C",
+      "B07S4CB9VT",
+      "B07S37RMMP",
+      "B00YMT0IKW",
+      "B00L2IQYWW"
+    ],
+    "qdrant_exact_top10": [
+      "B015FMZ4MQ",
+      "B091BWS8VF",
+      "B091BB18QV",
+      "B07S852KTG",
+      "B07S946NHS",
+      "B01MV80F5C",
+      "B07S4CB9VT",
+      "B07S37RMMP",
+      "B00YMT0IKW",
+      "B00L2IQYWW"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.6600577707947198,
+        "recall@10": 0.22580645161290322,
+        "mrr@10": 1.0,
+        "judged_relevant": 31,
+        "unjudged_returned": 2,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.6283632141178878,
+        "recall@10": 0.22580645161290322,
+        "mrr@10": 1.0,
+        "judged_relevant": 31,
+        "unjudged_returned": 3,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.689388273192989,
+        "recall@10": 0.25806451612903225,
+        "mrr@10": 1.0,
+        "judged_relevant": 31,
+        "unjudged_returned": 2,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B015FMZ4MQ",
+          "rank": 1,
+          "title": "HOGAR24 Base TAPIZADA + SIN Patas con Tejido 3D Y VÁLVULAS DE TRANSPIRACIÓN-160x200cm (2 Bases DE 80CM con Abrazadera)",
+          "brand": "hogar24",
+          "score": 33.26894417285469,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B09BW133YW",
+          "rank": 2,
+          "title": "Base tapizada Reforzada (SIN Patas), 3D Transpirable Antideslizante, Todas Las Medidas y Colores Disponibles (Wengue, 90x180)",
+          "brand": "cabeceroscamas",
+          "score": 32.40926438913347,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07DBQNP1X",
+          "rank": 3,
+          "title": "Nuevo Base Tapizada Gris Marengo 5 Refuerzos Transversales, Tubo 40x30 Mm, Tejido 3D Transpirable, 6cm Grosor (150x190, Sin Patas)",
+          "brand": "miroytengo",
+          "score": 31.58650156478361,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07S946NHS",
+          "rank": 4,
+          "title": "HOGAR24 ES Base tapizada 135 x 190 Reforzada sin Patas, tapizado 3D Color Negro + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 31.387361192682896,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07S852KTG",
+          "rank": 5,
+          "title": "HOGAR24 ES Base tapizada 150 x 190 Sin Patas, 5 Barras de Refuerzo. Tapizado 3D Color Gris + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 30.70990030999104,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B096W9CNHN",
+          "rank": 6,
+          "title": "Dreaming Kamahaus Base Tapizada con Tejido 3D AirFresh | Color Gris | 7 Barras transversales | Estructura metálica 40x30mm | Tablero Perforado | 90 x 200 cm | Sin Patas",
+          "brand": "dreaming kamahaus",
+          "score": 29.65168159279736,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B00T9Y8TQA",
+          "rank": 7,
+          "title": "HOGAR24 Base TAPIZADA + 6 Patas DE Metal con Tejido 3D Y VÁLVULAS DE TRANSPIRACIÓN-135x190cm-PATAS 26CM",
+          "brand": "hogar24",
+          "score": 29.619026871131446,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B01MV80F5C",
+          "rank": 8,
+          "title": "Ventadecolchones - Base Tapizada Modelo Drago con Sistema Antiruido Sin Patas 3D Beige Medida 160 x 200 cm",
+          "brand": "ventadecolchones.com",
+          "score": 29.59742633558694,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B078WV3BL1",
+          "rank": 9,
+          "title": "HOGAR24 Base Tapizada con 5 Barras Transversales y Tejido 3D Color Gris + 6 Patas de Metal 32cm, 135x190cm",
+          "brand": "hogar24",
+          "score": 28.739627036203153,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07BFFKCHC",
+          "rank": 10,
+          "title": "HOGAR24 Base Tapizada con 5 Barras Transversales y Tejido 3D Color Gris + 7 Patas de Metal 32cm, 150x200cm",
+          "brand": "hogar24",
+          "score": 28.739627036203153,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B015FMZ4MQ",
+          "rank": 1,
+          "title": "HOGAR24 Base TAPIZADA + SIN Patas con Tejido 3D Y VÁLVULAS DE TRANSPIRACIÓN-160x200cm (2 Bases DE 80CM con Abrazadera)",
+          "brand": "hogar24",
+          "score": 0.8915257,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B091BWS8VF",
+          "rank": 2,
+          "title": "Tapibase Partida Luxe, Base tapizada 150x200 cm Partida en Tejido piqué con Patas metálicas Incluidas de 25 cm de Altura, Alta firmeza, transpirabilidad y Resistencia",
+          "brand": "maxcolchon",
+          "score": 0.89018595,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B091BB18QV",
+          "rank": 3,
+          "title": "Tapibase Partida Luxe, Base tapizada 120x200 cm Partida en Tejido piqué con Patas metálicas Incluidas de 25 cm de Altura, Alta firmeza, transpirabilidad y Resistencia",
+          "brand": "maxcolchon",
+          "score": 0.8894439,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07S852KTG",
+          "rank": 4,
+          "title": "HOGAR24 ES Base tapizada 150 x 190 Sin Patas, 5 Barras de Refuerzo. Tapizado 3D Color Gris + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.8830478,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07S946NHS",
+          "rank": 5,
+          "title": "HOGAR24 ES Base tapizada 135 x 190 Reforzada sin Patas, tapizado 3D Color Negro + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.8824508,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B01MV80F5C",
+          "rank": 6,
+          "title": "Ventadecolchones - Base Tapizada Modelo Drago con Sistema Antiruido Sin Patas 3D Beige Medida 160 x 200 cm",
+          "brand": "ventadecolchones.com",
+          "score": 0.8812659,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07S4CB9VT",
+          "rank": 7,
+          "title": "HOGAR24 ES Base tapizada 90 x 190 Reforzada con 6 Patas metálicas Alto 26 cm, tapizado 3D Color Beige + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.874727,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07S37RMMP",
+          "rank": 8,
+          "title": "HOGAR24 ES Base tapizada 150 x 190 Reforzada con 7 Patas metálicas Alto 32 cm, tapizado 3D Color Beige + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.8745254,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B00YMT0IKW",
+          "rank": 9,
+          "title": "Base Tapizada Con Tejido 3D y Válculas de Transpiración y 6 Patas De Metal De 32 cm, 135x190cm",
+          "brand": "hogar24",
+          "score": 0.8733324,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B00L2IQYWW",
+          "rank": 10,
+          "title": "Famatel 5024-B - Base superficie sin toma tierra 10a 250v blanco nieve",
+          "brand": "famatel",
+          "score": 0.8722843,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B015FMZ4MQ",
+          "rank": 1,
+          "title": "HOGAR24 Base TAPIZADA + SIN Patas con Tejido 3D Y VÁLVULAS DE TRANSPIRACIÓN-160x200cm (2 Bases DE 80CM con Abrazadera)",
+          "brand": "hogar24",
+          "score": 0.027049180327868856,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07S852KTG",
+          "rank": 2,
+          "title": "HOGAR24 ES Base tapizada 150 x 190 Sin Patas, 5 Barras de Refuerzo. Tapizado 3D Color Gris + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.025625000000000002,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07S946NHS",
+          "rank": 3,
+          "title": "HOGAR24 ES Base tapizada 135 x 190 Reforzada sin Patas, tapizado 3D Color Negro + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.025540865384615384,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B01MV80F5C",
+          "rank": 4,
+          "title": "Ventadecolchones - Base Tapizada Modelo Drago con Sistema Antiruido Sin Patas 3D Beige Medida 160 x 200 cm",
+          "brand": "ventadecolchones.com",
+          "score": 0.024710338680926917,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B09BW133YW",
+          "rank": 5,
+          "title": "Base tapizada Reforzada (SIN Patas), 3D Transpirable Antideslizante, Todas Las Medidas y Colores Disponibles (Wengue, 90x180)",
+          "brand": "cabeceroscamas",
+          "score": 0.024182501104728235,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B091BB18QV",
+          "rank": 6,
+          "title": "Tapibase Partida Luxe, Base tapizada 120x200 cm Partida en Tejido piqué con Patas metálicas Incluidas de 25 cm de Altura, Alta firmeza, transpirabilidad y Resistencia",
+          "brand": "maxcolchon",
+          "score": 0.024100863974281697,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B091BWS8VF",
+          "rank": 7,
+          "title": "Tapibase Partida Luxe, Base tapizada 150x200 cm Partida en Tejido piqué con Patas metálicas Incluidas de 25 cm de Altura, Alta firmeza, transpirabilidad y Resistencia",
+          "brand": "maxcolchon",
+          "score": 0.02377609108159393,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B00YMT0IKW",
+          "rank": 8,
+          "title": "Base Tapizada Con Tejido 3D y Válculas de Transpiración y 6 Patas De Metal De 32 cm, 135x190cm",
+          "brand": "hogar24",
+          "score": 0.0233968632122295,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07BFFKCHC",
+          "rank": 9,
+          "title": "HOGAR24 Base Tapizada con 5 Barras Transversales y Tejido 3D Color Gris + 7 Patas de Metal 32cm, 150x200cm",
+          "brand": "hogar24",
+          "score": 0.02337022132796781,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07S4CB9VT",
+          "rank": 10,
+          "title": "HOGAR24 ES Base tapizada 90 x 190 Reforzada con 6 Patas metálicas Alto 26 cm, tapizado 3D Color Beige + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.0233669315758868,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "18868",
+    "query": "botines marrones mujer tacon medio",
+    "exact_top10": [
+      "B0714N7942",
+      "B07H97VGBP",
+      "B07XBNRNZQ",
+      "B071RN7FHT",
+      "B06X9WSSLL",
+      "B07JZ62WYD",
+      "B079FTG3Z7",
+      "B07S8V24XR",
+      "B07GJNCV8R",
+      "B079FXFQ7C"
+    ],
+    "qdrant_exact_top10": [
+      "B0714N7942",
+      "B07H97VGBP",
+      "B07XBNRNZQ",
+      "B071RN7FHT",
+      "B06X9WSSLL",
+      "B07JZ62WYD",
+      "B079FTG3Z7",
+      "B07S8V24XR",
+      "B07GJNCV8R",
+      "B079FXFQ7C"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.3728293050588288,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 1.0,
+        "judged_relevant": 9,
+        "unjudged_returned": 6,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.5708045917097231,
+        "recall@10": 0.4444444444444444,
+        "mrr@10": 1.0,
+        "judged_relevant": 9,
+        "unjudged_returned": 5,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.518181016649032,
+        "recall@10": 0.4444444444444444,
+        "mrr@10": 1.0,
+        "judged_relevant": 9,
+        "unjudged_returned": 5,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B07H97VGBP",
+          "rank": 1,
+          "title": "Logobeing Botines Mujer Tacon Invierno Planos Tacon Ancho Piel Botas de Mujer Medio Zapatos Combat Casual Planas Zapatos de Plataforma-5850(39,Marrón)",
+          "brand": "logobeing",
+          "score": 35.158810816310066,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07JZ62WYD",
+          "rank": 2,
+          "title": "Logobeing Zapatos de Tacón Alto Botas Mujer Invierno Martain Boot Zapatos con Cordones de Cuero Botines Mujer Tacon Plataforma Zapatos (39,Negro)",
+          "brand": "logobeing",
+          "score": 27.260050774613315,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B079FTG3Z7",
+          "rank": 3,
+          "title": "find. Botines con Puntera y Tacón Bajo Mujer, Plateado (Silver Silver), 36 EU",
+          "brand": "find.",
+          "score": 25.496100977198672,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B079FXFQ7C",
+          "rank": 4,
+          "title": "find. Botines con Puntera y Tacón Bajo Mujer, Negro (Black Black), 39 EU",
+          "brand": "find.",
+          "score": 25.496100977198672,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07GN7XRQ9",
+          "rank": 5,
+          "title": "Mujer Botas con Tacón Cuña Altos Cremallera Otoño Chelsea de Vestir Piel Transpirable Botines Zapatos de Tacón Fiesta Hebilla Calzado Romano 8cm Gris 38",
+          "brand": "neoker",
+          "score": 25.086683207275232,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07GJNCV8R",
+          "rank": 6,
+          "title": "Botines De Altos Tacón Mujer,Piel con Plataforma Ante Forrados Cordones 8 Cm Zapatos Moda Otoño Invierno Comodos Negro 39",
+          "brand": "joyto",
+          "score": 23.37851979273341,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08T9X4XT6",
+          "rank": 7,
+          "title": "UMore Botas de Invierno para Mujer Botas Altas hasta la Rodilla con tacón Medio de Bloque Botas largas de Pierna Ancha de Cuero para Mujer",
+          "brand": "umore",
+          "score": 22.598782672131865,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07FTNS8CR",
+          "rank": 8,
+          "title": "Angkorly - Zapatillas Moda Botines Botas Biker Botas Militares Plataforma Mujer Tachonado Hebilla Tacón Ancho Alto 5.5 CM Forrada de Piel - Negro 18 HQ2058 T 36",
+          "brand": "angkorly",
+          "score": 22.596537439201043,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B079Q8V9HG",
+          "rank": 9,
+          "title": "Rocket Dog Shayne, Botines Mujer, Marrón Tribal Brown Coast, Numeric_36 EU",
+          "brand": "rocket dog",
+          "score": 21.29458214101433,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B071RN7FHT",
+          "rank": 10,
+          "title": "find. Botines Chelsea de Ante para Mujer, Marrón (Congo), 38 EU",
+          "brand": "find.",
+          "score": 21.22242387531083,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B0714N7942",
+          "rank": 1,
+          "title": "find. Botines de Ante con Hebilla para Mujer, Marrón (Tan), 37 EU",
+          "brand": "find.",
+          "score": 0.9029913,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07H97VGBP",
+          "rank": 2,
+          "title": "Logobeing Botines Mujer Tacon Invierno Planos Tacon Ancho Piel Botas de Mujer Medio Zapatos Combat Casual Planas Zapatos de Plataforma-5850(39,Marrón)",
+          "brand": "logobeing",
+          "score": 0.9013824,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07XBNRNZQ",
+          "rank": 3,
+          "title": "Botín Alpe 4517 Marrón para Mujer 39 marrón",
+          "brand": "alpe",
+          "score": 0.89739066,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B071RN7FHT",
+          "rank": 4,
+          "title": "find. Botines Chelsea de Ante para Mujer, Marrón (Congo), 38 EU",
+          "brand": "find.",
+          "score": 0.89613605,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B06X9WSSLL",
+          "rank": 5,
+          "title": "find. Buck, Botas para Mujer, Marrón (Brown 03), 40 EU",
+          "brand": "find.",
+          "score": 0.8959627,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07JZ62WYD",
+          "rank": 6,
+          "title": "Logobeing Zapatos de Tacón Alto Botas Mujer Invierno Martain Boot Zapatos con Cordones de Cuero Botines Mujer Tacon Plataforma Zapatos (39,Negro)",
+          "brand": "logobeing",
+          "score": 0.8954473,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B079FTG3Z7",
+          "rank": 7,
+          "title": "find. Botines con Puntera y Tacón Bajo Mujer, Plateado (Silver Silver), 36 EU",
+          "brand": "find.",
+          "score": 0.8943974,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07S8V24XR",
+          "rank": 8,
+          "title": "BRONX Botines de Cuero Real botín Moderno para Mujer con Hebillas y Tachuelas Gris Oscuro, tamaño:36",
+          "brand": "bronx",
+          "score": 0.8920483,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07GJNCV8R",
+          "rank": 9,
+          "title": "Botines De Altos Tacón Mujer,Piel con Plataforma Ante Forrados Cordones 8 Cm Zapatos Moda Otoño Invierno Comodos Negro 39",
+          "brand": "joyto",
+          "score": 0.8882356,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B079FXFQ7C",
+          "rank": 10,
+          "title": "find. Botines con Puntera y Tacón Bajo Mujer, Negro (Black Black), 39 EU",
+          "brand": "find.",
+          "score": 0.8855808,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B07H97VGBP",
+          "rank": 1,
+          "title": "Logobeing Botines Mujer Tacon Invierno Planos Tacon Ancho Piel Botas de Mujer Medio Zapatos Combat Casual Planas Zapatos de Plataforma-5850(39,Marrón)",
+          "brand": "logobeing",
+          "score": 0.026784769962982548,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07JZ62WYD",
+          "rank": 2,
+          "title": "Logobeing Zapatos de Tacón Alto Botas Mujer Invierno Martain Boot Zapatos con Cordones de Cuero Botines Mujer Tacon Plataforma Zapatos (39,Negro)",
+          "brand": "logobeing",
+          "score": 0.025635386119257086,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B0714N7942",
+          "rank": 3,
+          "title": "find. Botines de Ante con Hebilla para Mujer, Marrón (Tan), 37 EU",
+          "brand": "find.",
+          "score": 0.025548372200415607,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B079FTG3Z7",
+          "rank": 4,
+          "title": "find. Botines con Puntera y Tacón Bajo Mujer, Plateado (Silver Silver), 36 EU",
+          "brand": "find.",
+          "score": 0.025242833451788675,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B071RN7FHT",
+          "rank": 5,
+          "title": "find. Botines Chelsea de Ante para Mujer, Marrón (Congo), 38 EU",
+          "brand": "find.",
+          "score": 0.024910714285714286,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B079FXFQ7C",
+          "rank": 6,
+          "title": "find. Botines con Puntera y Tacón Bajo Mujer, Negro (Black Black), 39 EU",
+          "brand": "find.",
+          "score": 0.024441964285714286,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07GJNCV8R",
+          "rank": 7,
+          "title": "Botines De Altos Tacón Mujer,Piel con Plataforma Ante Forrados Cordones 8 Cm Zapatos Moda Otoño Invierno Comodos Negro 39",
+          "brand": "joyto",
+          "score": 0.024341238471673257,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B06X9WSSLL",
+          "rank": 8,
+          "title": "find. Buck, Botas para Mujer, Marrón (Brown 03), 40 EU",
+          "brand": "find.",
+          "score": 0.024051282051282052,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08T9X4XT6",
+          "rank": 9,
+          "title": "UMore Botas de Invierno para Mujer Botas Altas hasta la Rodilla con tacón Medio de Bloque Botas largas de Pierna Ancha de Cuero para Mujer",
+          "brand": "umore",
+          "score": 0.023034825870646765,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07VQJFQBD",
+          "rank": 10,
+          "title": "Alpe 43721119 - Botines Mujer Marrón Talla 41",
+          "brand": "alpe",
+          "score": 0.022792998477929982,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "28703",
+    "query": "convertibles 2 en 1 portátil tactil",
+    "exact_top10": [
+      "B083BM815K",
+      "B08FC69VMH",
+      "B08822GWJV",
+      "B092JB6FPY",
+      "B07XT5ZSJD",
+      "B00O6T7N2O",
+      "B08V54D9JP",
+      "B08RZ19NDS",
+      "B08M3LJX5H",
+      "B07B94G52C"
+    ],
+    "qdrant_exact_top10": [
+      "B083BM815K",
+      "B08FC69VMH",
+      "B08822GWJV",
+      "B092JB6FPY",
+      "B07XT5ZSJD",
+      "B00O6T7N2O",
+      "B08V54D9JP",
+      "B08RZ19NDS",
+      "B08M3LJX5H",
+      "B07B94G52C"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.715550648768261,
+        "recall@10": 0.15384615384615385,
+        "mrr@10": 1.0,
+        "judged_relevant": 39,
+        "unjudged_returned": 4,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.7631925784528222,
+        "recall@10": 0.1794871794871795,
+        "mrr@10": 1.0,
+        "judged_relevant": 39,
+        "unjudged_returned": 3,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.820850119850176,
+        "recall@10": 0.20512820512820512,
+        "mrr@10": 1.0,
+        "judged_relevant": 39,
+        "unjudged_returned": 2,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B083BM815K",
+          "rank": 1,
+          "title": "TECLAST F5 2 en 1 360 ° convertible pantalla táctil portátil 11.6 pulgadas 1920 x 1080 Full HD IPS Laptop 8GB RAM 256GB ROM SSD Notebook",
+          "brand": "teclast",
+          "score": 21.13965204057432,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07XT5ZSJD",
+          "rank": 2,
+          "title": "BMAX Y13 2 en 1 Ordenador portátil, táctil Convertible Notebook de 13.3” FHD 1080P Pantalla (Celeron Quad Core N4120, 8GB RAM, 256GB SSD, Windows 10)",
+          "brand": "bmax",
+          "score": 21.000100171574523,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08FC69VMH",
+          "rank": 3,
+          "title": "Acer Chromebook Spin 514 - Ordenador Portátil 2 en 1 Convertible y Tactil 14\" Full HD, (AMD Ryzen 3 3250C, 8GB RAM, 128GB SSD, UMA Graphics, Chrome OS), Color Plata - Teclado QWERTY Español",
+          "brand": "acer",
+          "score": 20.264345393053745,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08V54D9JP",
+          "rank": 4,
+          "title": "Acer Chromebook Spin 513 CP513-1H - Ordenador Portátil 2 en 1 Convertible y Táctil 13.3” Full HD IPS (Qualcomm Snapdragon SC7180, 8GB RAM, 64GB eMMc, UMA Graphics, Chrome OS), Color Azul",
+          "brand": "acer",
+          "score": 20.264345393053745,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07FK1M4KM",
+          "rank": 5,
+          "title": "Microsoft Surface Go - Ordenador portátil 2 en 1, 10'' (Wifi, Intel Pentium 4415Y, 4GB RAM, 64GB EMMC, Windows 10) Plata",
+          "brand": "microsoft",
+          "score": 19.254057117085434,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08RZ19NDS",
+          "rank": 6,
+          "title": "BMAX Ordenador portátil Y11 2 en 1 de 11,6 pulgadas (29,46 cm), pantalla táctil convertible Intel N4100, 8 GB de RAM, 256 GB de SSD, Windows 10 de 64 bits, Full HD IPS-1920 x 1080, tipo C",
+          "brand": "bmax",
+          "score": 18.993909653972715,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08HZ3YBPH",
+          "rank": 7,
+          "title": "BMAX Y13 Pro Computadora Portatil, Convertible Tactil Laptop13.3 Pulgadas Ordenador Portatil, Windows 10 Core M5 6Y54 (hasta 2,7GHz) , 8GB RAM +256 SSD, 1920×1080 FHD, USB C, WiFi 2.4GHz/5GHz",
+          "brand": "bmax",
+          "score": 16.807164362331434,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07KRT1Q62",
+          "rank": 8,
+          "title": "Columbia Silver Ridge II Pantalones de Senderismo Convertibles, Hombre, Verde (Cypress), 28 32",
+          "brand": "columbia",
+          "score": 16.053737079091356,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B09C1ZZN1P",
+          "rank": 9,
+          "title": "Plancha Vertical Vapor 2000W,Depósito de 330ML,Pantalla LCD,Plancha Vertical,Plancha de Ropa Vertical&Horizontal,Calienta en 20 Segundos,Plancha de Viaje Portátil,Plancha portátil 2 en 1",
+          "brand": "dodo cool praliser",
+          "score": 15.609249028022072,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B094Y28G6D",
+          "rank": 10,
+          "title": "Cecotec Aire Acondicionado Portátil ForceClima 7350 Touch Smart. 790 W, 7000 BTU, Mando a Distancia, Control Táctil, 4 Modos de Funcionamiento, 2 Velocidades, Pantalla LED, Cobertura 15 m2",
+          "brand": "cecotec",
+          "score": 15.44502705552672,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B083BM815K",
+          "rank": 1,
+          "title": "TECLAST F5 2 en 1 360 ° convertible pantalla táctil portátil 11.6 pulgadas 1920 x 1080 Full HD IPS Laptop 8GB RAM 256GB ROM SSD Notebook",
+          "brand": "teclast",
+          "score": 0.8944847,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08FC69VMH",
+          "rank": 2,
+          "title": "Acer Chromebook Spin 514 - Ordenador Portátil 2 en 1 Convertible y Tactil 14\" Full HD, (AMD Ryzen 3 3250C, 8GB RAM, 128GB SSD, UMA Graphics, Chrome OS), Color Plata - Teclado QWERTY Español",
+          "brand": "acer",
+          "score": 0.8928977,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08822GWJV",
+          "rank": 3,
+          "title": "Lenovo Yoga Chromebook C630 - Portátil táctil convertible 15.6\" FullHD (Intel Core i5-8250U, 8GB RAM, 128GB eMMC, Intel UHD Graphics, Chrome OS), Color azul - Teclado QWERTY español",
+          "brand": "lenovo",
+          "score": 0.88245606,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B092JB6FPY",
+          "rank": 4,
+          "title": "Lenovo ThinkBook 14s Yoga - Portátil táctil convertible 14\" FullHD (Intel Core i7-1165G7, 16GB RAM, 512GB SSD, Intel Iris Xe Graphics, Windows 10 Pro), Color Azul - Teclado QWERTY Español",
+          "brand": "lenovo",
+          "score": 0.88227034,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07XT5ZSJD",
+          "rank": 5,
+          "title": "BMAX Y13 2 en 1 Ordenador portátil, táctil Convertible Notebook de 13.3” FHD 1080P Pantalla (Celeron Quad Core N4120, 8GB RAM, 256GB SSD, Windows 10)",
+          "brand": "bmax",
+          "score": 0.8805953,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B00O6T7N2O",
+          "rank": 6,
+          "title": "Desconocido Ordenador All-IN-One ECS-G11 21'' TACTIL (Barebone",
+          "brand": "desconocido",
+          "score": 0.87700176,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08V54D9JP",
+          "rank": 7,
+          "title": "Acer Chromebook Spin 513 CP513-1H - Ordenador Portátil 2 en 1 Convertible y Táctil 13.3” Full HD IPS (Qualcomm Snapdragon SC7180, 8GB RAM, 64GB eMMc, UMA Graphics, Chrome OS), Color Azul",
+          "brand": "acer",
+          "score": 0.8765347,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08RZ19NDS",
+          "rank": 8,
+          "title": "BMAX Ordenador portátil Y11 2 en 1 de 11,6 pulgadas (29,46 cm), pantalla táctil convertible Intel N4100, 8 GB de RAM, 256 GB de SSD, Windows 10 de 64 bits, Full HD IPS-1920 x 1080, tipo C",
+          "brand": "bmax",
+          "score": 0.87387633,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08M3LJX5H",
+          "rank": 9,
+          "title": "Lenovo IdeaPad Flex 5 - Portátil táctil convertible 14\" FullHD (AMD Ryzen 7-4700U, 8GB RAM, 512GB SSD, AMD Radeon Graphics, Windows 10 Home), Color Gris - Teclado QWERTY Español",
+          "brand": "lenovo",
+          "score": 0.8724301,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07B94G52C",
+          "rank": 10,
+          "title": "Lenovo ThinkPad X1 Yoga Segunda Gen 14\" portátil táctil/Tablet Convertible - Core i5 a 2,5 GHz, 8 GB de RAM, 256 GB, Windows 10 Pro",
+          "brand": "lenovo",
+          "score": 0.87237936,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B083BM815K",
+          "rank": 1,
+          "title": "TECLAST F5 2 en 1 360 ° convertible pantalla táctil portátil 11.6 pulgadas 1920 x 1080 Full HD IPS Laptop 8GB RAM 256GB ROM SSD Notebook",
+          "brand": "teclast",
+          "score": 0.027049180327868856,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08FC69VMH",
+          "rank": 2,
+          "title": "Acer Chromebook Spin 514 - Ordenador Portátil 2 en 1 Convertible y Tactil 14\" Full HD, (AMD Ryzen 3 3250C, 8GB RAM, 128GB SSD, UMA Graphics, Chrome OS), Color Plata - Teclado QWERTY Español",
+          "brand": "acer",
+          "score": 0.02644649257552483,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07XT5ZSJD",
+          "rank": 3,
+          "title": "BMAX Y13 2 en 1 Ordenador portátil, táctil Convertible Notebook de 13.3” FHD 1080P Pantalla (Celeron Quad Core N4120, 8GB RAM, 256GB SSD, Windows 10)",
+          "brand": "bmax",
+          "score": 0.02586848635235732,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08V54D9JP",
+          "rank": 4,
+          "title": "Acer Chromebook Spin 513 CP513-1H - Ordenador Portátil 2 en 1 Convertible y Táctil 13.3” Full HD IPS (Qualcomm Snapdragon SC7180, 8GB RAM, 64GB eMMc, UMA Graphics, Chrome OS), Color Azul",
+          "brand": "acer",
+          "score": 0.02508162313432836,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08RZ19NDS",
+          "rank": 5,
+          "title": "BMAX Ordenador portátil Y11 2 en 1 de 11,6 pulgadas (29,46 cm), pantalla táctil convertible Intel N4100, 8 GB de RAM, 256 GB de SSD, Windows 10 de 64 bits, Full HD IPS-1920 x 1080, tipo C",
+          "brand": "bmax",
+          "score": 0.024554367201426026,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08HZ3YBPH",
+          "rank": 6,
+          "title": "BMAX Y13 Pro Computadora Portatil, Convertible Tactil Laptop13.3 Pulgadas Ordenador Portatil, Windows 10 Core M5 6Y54 (hasta 2,7GHz) , 8GB RAM +256 SSD, 1920×1080 FHD, USB C, WiFi 2.4GHz/5GHz",
+          "brand": "bmax",
+          "score": 0.023785999579566952,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07B94G52C",
+          "rank": 7,
+          "title": "Lenovo ThinkPad X1 Yoga Segunda Gen 14\" portátil táctil/Tablet Convertible - Core i5 a 2,5 GHz, 8 GB de RAM, 256 GB, Windows 10 Pro",
+          "brand": "lenovo",
+          "score": 0.023440643863179074,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B077NHFMM4",
+          "rank": 8,
+          "title": "HP Pavilion x360 14-ba138ns - Portátil convertible táctil 14\" FullHD (Intel Core i5-8250U, 8 GB RAM, 1 TB HDD , Intel Graphics, Windows 10); color plata - Teclado QWERTY Español",
+          "brand": "hp",
+          "score": 0.022361111111111113,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08GYFBKD4",
+          "rank": 9,
+          "title": "Ordenadores Portatiles, iProda 360°Pantalla Táctil, Portátil Convertible 11.6 Pulgada, Intel Quad Core N4100, hasta 2,40 GHz 4GB RAM 64GB eMMC, Expansión de 512 GB, Windows 10 Pro, FHD 1920 x 1080",
+          "brand": "iproda",
+          "score": 0.021720214190093706,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B089YT2VDN",
+          "rank": 10,
+          "title": "Acer Spin 1 SP111-33 - Ordenador Portátil Táctil 11.6\" HD, (Intel Celeron N4020, 4GB RAM, 64GB eMMc, Intel UHD Graphics 600, Windows 10 Home S), Color Negro - Teclado QWERTY Español",
+          "brand": "acer",
+          "score": 0.021129462796129463,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "31224",
+    "query": "cámaras bridge baratas",
+    "exact_top10": [
+      "B006Q8VAL8",
+      "B01NARXQ2E",
+      "B07HP6XKC6",
+      "B01MU31H1P",
+      "B07CQ5RQX9",
+      "B08BYKQLZC",
+      "B07NYVMTDJ",
+      "B08MQF68VD",
+      "B001EHEH9I",
+      "B0921VFJ2C"
+    ],
+    "qdrant_exact_top10": [
+      "B006Q8VAL8",
+      "B01NARXQ2E",
+      "B07HP6XKC6",
+      "B01MU31H1P",
+      "B07CQ5RQX9",
+      "B08BYKQLZC",
+      "B07NYVMTDJ",
+      "B08MQF68VD",
+      "B001EHEH9I",
+      "B0921VFJ2C"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.3058919007808562,
+        "recall@10": 0.2,
+        "mrr@10": 0.5,
+        "judged_relevant": 15,
+        "unjudged_returned": 7,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.37423471391508595,
+        "recall@10": 0.2,
+        "mrr@10": 1.0,
+        "judged_relevant": 15,
+        "unjudged_returned": 7,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.46834818308972714,
+        "recall@10": 0.2,
+        "mrr@10": 1.0,
+        "judged_relevant": 15,
+        "unjudged_returned": 7,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B07JLWWQZX",
+          "rank": 1,
+          "title": "Red Bridge Suéter con Capucha Casual Acanalado de Hombre Pulover con Cremallera Invierno Jersey Negra",
+          "brand": "redbridge",
+          "score": 14.60933325524948,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07HP6XKC6",
+          "rank": 2,
+          "title": "Canon PowerShot SX70 HS - Cámara bridge de 20.3 MP (zoom óptico de 65x, DIGIC 8, 10 fps, Vídeo 4K, LCD, ángulo variable) negro",
+          "brand": "canon",
+          "score": 13.679762393369371,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08629FFMX",
+          "rank": 3,
+          "title": "Fossen MuRope Camisetas sin Mangas Mujer Baratas - Camiseta Deporte Mujer Tirantes Tallas Grandes, Blusas Mujer Sexy",
+          "brand": "fossen murope",
+          "score": 13.494283316640963,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08629VH7M",
+          "rank": 4,
+          "title": "Fossen MuRope Camisetas sin Mangas Mujer Baratas - Camiseta Deporte Mujer Tirantes Tallas Grandes, Blusas Mujer Sexy",
+          "brand": "fossen murope",
+          "score": 13.494283316640963,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B0862B3NK8",
+          "rank": 5,
+          "title": "Fossen MuRope Camisetas sin Mangas Mujer Baratas - Camiseta Deporte Mujer Tirantes Tallas Grandes, Blusas Mujer Sexy",
+          "brand": "fossen murope",
+          "score": 13.494283316640963,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B01MU31H1P",
+          "rank": 6,
+          "title": "Sony DSC-HX350, Cámara Bridge BionZ X de 20.4 MP y Zoom 50x, HDMI, Negro",
+          "brand": "sony",
+          "score": 13.10639140887349,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08629TVJ1",
+          "rank": 7,
+          "title": "Fossen MuRope Camisetas sin Mangas Mujer Baratas - Camiseta Deporte Mujer Tirantes Tallas Grandes, Blusas Mujer Sexy",
+          "brand": "fossen murope",
+          "score": 12.429864596752909,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07VWDWS2D",
+          "rank": 8,
+          "title": "Poachers Camisas de Hombre Estampadas Camisas Hawaianas Hombre Cerveza Camisas Hombre Manga Larga Flores Camisas Hombre Verano Camisetas Hombre Baratas",
+          "brand": "poachers",
+          "score": 12.120185049075513,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B01NARXQ2E",
+          "rank": 9,
+          "title": "Panasonic Lumix DC-FZ82 - Cámara Bridge de 18.1 MP (Zoom de 60X, Objetivo F2.8-5.9 de 20-1200 mm, tecnología DFD, 4K, WIFI), Color Negro",
+          "brand": "panasonic",
+          "score": 12.081670027747824,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B006Q8VAL8",
+          "rank": 10,
+          "title": "Fujifilm FinePix S4200 Bridge Camera Cámara Puente 14 MP 1/2.3\" CCD 4288 x 3216 Pixeles Negro - Cámara Digital (14 MP, 4288 x 3216 Pixeles, CCD, 24x, HD, Negro)",
+          "brand": "fujifilm",
+          "score": 12.00346260717598,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B006Q8VAL8",
+          "rank": 1,
+          "title": "Fujifilm FinePix S4200 Bridge Camera Cámara Puente 14 MP 1/2.3\" CCD 4288 x 3216 Pixeles Negro - Cámara Digital (14 MP, 4288 x 3216 Pixeles, CCD, 24x, HD, Negro)",
+          "brand": "fujifilm",
+          "score": 0.86960363,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B01NARXQ2E",
+          "rank": 2,
+          "title": "Panasonic Lumix DC-FZ82 - Cámara Bridge de 18.1 MP (Zoom de 60X, Objetivo F2.8-5.9 de 20-1200 mm, tecnología DFD, 4K, WIFI), Color Negro",
+          "brand": "panasonic",
+          "score": 0.8680629,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07HP6XKC6",
+          "rank": 3,
+          "title": "Canon PowerShot SX70 HS - Cámara bridge de 20.3 MP (zoom óptico de 65x, DIGIC 8, 10 fps, Vídeo 4K, LCD, ángulo variable) negro",
+          "brand": "canon",
+          "score": 0.86453253,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B01MU31H1P",
+          "rank": 4,
+          "title": "Sony DSC-HX350, Cámara Bridge BionZ X de 20.4 MP y Zoom 50x, HDMI, Negro",
+          "brand": "sony",
+          "score": 0.8638221,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07CQ5RQX9",
+          "rank": 5,
+          "title": "DURAGADGET Bolsa Acolchada Profesional Negra con Compartimentos e Interior en Gris para Cámara Light L16 | Lenovo Mirage Camera | Blackmagic Pocket Cinema Camera 4K",
+          "brand": "duragadget",
+          "score": 0.8595489,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08BYKQLZC",
+          "rank": 6,
+          "title": "Netvue Camara Vigilancia WiFi Interior, Camaras Vigilancia Domicilio WiFi 1080P, Camara IP Audio Bidireccional Compatible con Alexa, Camara Bebe Vista 360° Visión Nocturna & Detección de Movimiento",
+          "brand": "netvue",
+          "score": 0.8551078,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07NYVMTDJ",
+          "rank": 7,
+          "title": "Endoscopio USB con 6 luces LED ajustables, Anykit 1200P HD boroscopio semirrígido impermeable cámara de inspección para Android, MacBook y Windows PC 7 m (23 pies)",
+          "brand": "anykit",
+          "score": 0.8530686,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08MQF68VD",
+          "rank": 8,
+          "title": "Mini Camara,1080P HD Micro Camara Vigilancia Grabadora de Video Portátil con IR Visión Nocturna Detector de Movimiento, Camara Seguridad Pequeña Inalambrica Interior/Exterior",
+          "brand": "betterqualityremote",
+          "score": 0.8526999,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B001EHEH9I",
+          "rank": 9,
+          "title": "Bruder-S2412070 Mercedes-Benz peliculas y TV Camión Sprinter Caballo, Color Gris, Blanco, 45 x 17 cm (2533)",
+          "brand": "bruder",
+          "score": 0.85254556,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B0921VFJ2C",
+          "rank": 10,
+          "title": "2021 Webcam AutoFocus de 60FPS con Luz de Anillo y Cubierta de Privacidad, NexiGo N620E 1080P Cámara Web, Micrófonos Estéreo Duales, para Zoom, Skype, Teams",
+          "brand": "nexigo",
+          "score": 0.85222375,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B07HP6XKC6",
+          "rank": 1,
+          "title": "Canon PowerShot SX70 HS - Cámara bridge de 20.3 MP (zoom óptico de 65x, DIGIC 8, 10 fps, Vídeo 4K, LCD, ángulo variable) negro",
+          "brand": "canon",
+          "score": 0.026356886840757807,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B006Q8VAL8",
+          "rank": 2,
+          "title": "Fujifilm FinePix S4200 Bridge Camera Cámara Puente 14 MP 1/2.3\" CCD 4288 x 3216 Pixeles Negro - Cámara Digital (14 MP, 4288 x 3216 Pixeles, CCD, 24x, HD, Negro)",
+          "brand": "fujifilm",
+          "score": 0.025679156908665107,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B01NARXQ2E",
+          "rank": 3,
+          "title": "Panasonic Lumix DC-FZ82 - Cámara Bridge de 18.1 MP (Zoom de 60X, Objetivo F2.8-5.9 de 20-1200 mm, tecnología DFD, 4K, WIFI), Color Negro",
+          "brand": "panasonic",
+          "score": 0.025549322113136978,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B01MU31H1P",
+          "rank": 4,
+          "title": "Sony DSC-HX350, Cámara Bridge BionZ X de 20.4 MP y Zoom 50x, HDMI, Negro",
+          "brand": "sony",
+          "score": 0.02547348484848485,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08BYKQLZC",
+          "rank": 5,
+          "title": "Netvue Camara Vigilancia WiFi Interior, Camaras Vigilancia Domicilio WiFi 1080P, Camara IP Audio Bidireccional Compatible con Alexa, Camara Bebe Vista 360° Visión Nocturna & Detección de Movimiento",
+          "brand": "netvue",
+          "score": 0.022373737373737376,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07R9971GF",
+          "rank": 6,
+          "title": "TOPRUI Cámaras de Marcha Atrás Inalámbrica Cámaras de Visión Kit 7 Pulgadas TFT LCD Monitor Señal Mejorada 2.4G / IP67 Impermeable / 18 LED de visión Nocturna para Coche/Camión/RVs",
+          "brand": "toprui",
+          "score": 0.021324894514767934,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B089M8K16G",
+          "rank": 7,
+          "title": "Camara Espia Oculta Sumergible, NIYPS 1080P HD Mini Camaras de Vigilancia Portátil Secreta Compacta con Sensor Movimiento y IR Visión Nocturna, Camara Seguridad Pequeña Exterior/Interior",
+          "brand": "niyps",
+          "score": 0.020290383773529843,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B0719LXRB8",
+          "rank": 8,
+          "title": "Cámaras de seguridad doméstica 1280 * 720P 1 millón de píxeles / 2 Way Talk / con reproducción de vídeo inalámbrico WLAN cámara IP 24 horas de vídeo",
+          "brand": "countdownpas",
+          "score": 0.019414893617021277,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B099BGVJ52",
+          "rank": 9,
+          "title": "Lente telescópica, 420‐800 mm F8.3‐16 Lente telefoto con Zoom de Enfoque Manual, para cámaras Canon con Montura EF(Black)",
+          "brand": "cigemay",
+          "score": 0.019151069518716576,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B089MB4G2Y",
+          "rank": 10,
+          "title": "Mini Camara Espia Oculta Video Cámara,NIYPS HD 1080P Camaras de Vigilancia Portátil Secreta Compacta con Detector de Movimiento IR Visión Nocturna, Camara Seguridad Pequeña Interior/Exterior",
+          "brand": "niyps",
+          "score": 0.018506493506493506,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "33633",
+    "query": "disfraz halloween talla grande hombre",
+    "exact_top10": [
+      "B004RZL7UG",
+      "B07TG2VB9F",
+      "B07NY97H69",
+      "B07HHX8TNL",
+      "B0753RX9VR",
+      "B07XD9D2HB",
+      "B0161N7XAO",
+      "B00X1ASPGM",
+      "B002OE385O",
+      "B07Y5GJS4V"
+    ],
+    "qdrant_exact_top10": [
+      "B004RZL7UG",
+      "B07TG2VB9F",
+      "B07NY97H69",
+      "B07HHX8TNL",
+      "B0753RX9VR",
+      "B07XD9D2HB",
+      "B0161N7XAO",
+      "B00X1ASPGM",
+      "B002OE385O",
+      "B07Y5GJS4V"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.2921600519472276,
+        "recall@10": 0.25,
+        "mrr@10": 1.0,
+        "judged_relevant": 4,
+        "unjudged_returned": 8,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.08598583615154548,
+        "recall@10": 0.25,
+        "mrr@10": 0.16666666666666666,
+        "judged_relevant": 4,
+        "unjudged_returned": 9,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.12069638017363994,
+        "recall@10": 0.25,
+        "mrr@10": 0.3333333333333333,
+        "judged_relevant": 4,
+        "unjudged_returned": 9,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B07XD9D2HB",
+          "rank": 1,
+          "title": "New Largo Capa con Capucha Terciopelo Disfraz de Halloween para Mujeres Hombres Halloween Fiesta Disfraces",
+          "brand": "mujer feliz",
+          "score": 26.27685418995762,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07Z8N7Z3K",
+          "rank": 2,
+          "title": "TwoCC - Capa de Disfraz de Halloween para Cosplay, Disfraz de Calavera, murciélago, Calabaza, Capa, toldo, Sombrero de Bruja, B, Talla única",
+          "brand": "twocc",
+          "score": 24.13732420381408,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B004RZL7UG",
+          "rank": 3,
+          "title": "Wonder - Disfraz de mujer maravilla de halloween para mujer, talla XS (889897_XS)",
+          "brand": "wonder",
+          "score": 22.91519715396084,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B00EM9ZVAY",
+          "rank": 4,
+          "title": "ORION COSTUMES unisexo Primo Eso Halloween peliculas disfraz",
+          "brand": "orion costumes",
+          "score": 22.35678446683373,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07TG2VB9F",
+          "rank": 5,
+          "title": "LOLANTA Traje de Hombre de Hago de Oz para Niñas Traje de Hombre de Hojalata Traje Hacha Halloween Disfraz de Disfraz de Plata",
+          "brand": "lolanta",
+          "score": 22.322440811916692,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B000GWJ9PY",
+          "rank": 6,
+          "title": "Halloween - Disfraz de Vampiresa gótica para niña, Talla L infantil 8-10 años (Rubie's 881029-L)",
+          "brand": "rubies",
+          "score": 21.943407143869376,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B00X1ASPGM",
+          "rank": 7,
+          "title": "Fun Shack Peluca Blanca y Negra de la Villana de los Dalmatas, Disfraz Halloween Mujer Disponible en Talla Única",
+          "brand": "fun shack",
+          "score": 21.713203211666503,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08HCN5W8Z",
+          "rank": 8,
+          "title": "ZANZEA Vestido de Punto asimétrico de Manga Larga Suelta de Invierno Casual Sexy para Mujer Halloween Talla Grande 03-Calabaza S",
+          "brand": "zanzea",
+          "score": 21.22949954019082,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07NY97H69",
+          "rank": 9,
+          "title": "Larga Capa de Vampiro Diablo de Terciopelo con Capucha para Disfraz de Fiesta Halloween y Carnaval,Talla Unica,para Adulto Mujeres Hombres (Negra)",
+          "brand": "cotigo",
+          "score": 21.194395414683157,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B00VVK0QNO",
+          "rank": 10,
+          "title": "Disfraz de bruja para niña con vestido de fiesta adornado para Halloween, de la marca Amscan",
+          "brand": "amscan international",
+          "score": 19.591215590122914,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B004RZL7UG",
+          "rank": 1,
+          "title": "Wonder - Disfraz de mujer maravilla de halloween para mujer, talla XS (889897_XS)",
+          "brand": "wonder",
+          "score": 0.88930357,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07TG2VB9F",
+          "rank": 2,
+          "title": "LOLANTA Traje de Hombre de Hago de Oz para Niñas Traje de Hombre de Hojalata Traje Hacha Halloween Disfraz de Disfraz de Plata",
+          "brand": "lolanta",
+          "score": 0.8811046,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07NY97H69",
+          "rank": 3,
+          "title": "Larga Capa de Vampiro Diablo de Terciopelo con Capucha para Disfraz de Fiesta Halloween y Carnaval,Talla Unica,para Adulto Mujeres Hombres (Negra)",
+          "brand": "cotigo",
+          "score": 0.8779975,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07HHX8TNL",
+          "rank": 4,
+          "title": "tianxinxishop Disfraz de Jon Snow para Hombre Disfraz de Rey Knight Medieval Traje Capa de Guerrero Conjunto Completo, L",
+          "brand": "tianxinxishop",
+          "score": 0.8767234,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B0753RX9VR",
+          "rank": 5,
+          "title": "WIDMANN-Disfraz para adultos Malefica, large (03703)",
+          "brand": "widmann",
+          "score": 0.875919,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07XD9D2HB",
+          "rank": 6,
+          "title": "New Largo Capa con Capucha Terciopelo Disfraz de Halloween para Mujeres Hombres Halloween Fiesta Disfraces",
+          "brand": "mujer feliz",
+          "score": 0.8757791,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B0161N7XAO",
+          "rank": 7,
+          "title": "Guirca- Disfraz adulta súperstar, Talla 38-40 (80841.0)",
+          "brand": "guirca",
+          "score": 0.8757218,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B00X1ASPGM",
+          "rank": 8,
+          "title": "Fun Shack Peluca Blanca y Negra de la Villana de los Dalmatas, Disfraz Halloween Mujer Disponible en Talla Única",
+          "brand": "fun shack",
+          "score": 0.87524986,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B002OE385O",
+          "rank": 9,
+          "title": "WIDMANN Widman - Disfraz de Navidad para mujer, talla L (35113)",
+          "brand": "widmann",
+          "score": 0.874429,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07Y5GJS4V",
+          "rank": 10,
+          "title": "Disfraz de Audrey descendientes 3 para niñas y Mujeres, Disfraz de Mono clásico de Halloween para Adultos y niños",
+          "brand": "vlago",
+          "score": 0.87392414,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B004RZL7UG",
+          "rank": 1,
+          "title": "Wonder - Disfraz de mujer maravilla de halloween para mujer, talla XS (889897_XS)",
+          "brand": "wonder",
+          "score": 0.02671090294041114,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07TG2VB9F",
+          "rank": 2,
+          "title": "LOLANTA Traje de Hombre de Hago de Oz para Niñas Traje de Hombre de Hojalata Traje Hacha Halloween Disfraz de Disfraz de Plata",
+          "brand": "lolanta",
+          "score": 0.026129032258064518,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07XD9D2HB",
+          "rank": 3,
+          "title": "New Largo Capa con Capucha Terciopelo Disfraz de Halloween para Mujeres Hombres Halloween Fiesta Disfraces",
+          "brand": "mujer feliz",
+          "score": 0.025807252856433184,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07NY97H69",
+          "rank": 4,
+          "title": "Larga Capa de Vampiro Diablo de Terciopelo con Capucha para Disfraz de Fiesta Halloween y Carnaval,Talla Unica,para Adulto Mujeres Hombres (Negra)",
+          "brand": "cotigo",
+          "score": 0.025293305728088335,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B00X1ASPGM",
+          "rank": 5,
+          "title": "Fun Shack Peluca Blanca y Negra de la Villana de los Dalmatas, Disfraz Halloween Mujer Disponible en Talla Única",
+          "brand": "fun shack",
+          "score": 0.02440737489025461,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07JCK13L4",
+          "rank": 6,
+          "title": "WIDMANN-Mad Joker Disfraz, multicolor, (XS) (WDM08039)",
+          "brand": "widmann",
+          "score": 0.02323943661971831,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B00VVK0QNO",
+          "rank": 7,
+          "title": "Disfraz de bruja para niña con vestido de fiesta adornado para Halloween, de la marca Amscan",
+          "brand": "amscan international",
+          "score": 0.022984344422700587,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07Y5GJS4V",
+          "rank": 8,
+          "title": "Disfraz de Audrey descendientes 3 para niñas y Mujeres, Disfraz de Mono clásico de Halloween para Adultos y niños",
+          "brand": "vlago",
+          "score": 0.02261904761904762,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B000GWJ9PY",
+          "rank": 9,
+          "title": "Halloween - Disfraz de Vampiresa gótica para niña, Talla L infantil 8-10 años (Rubie's 881029-L)",
+          "brand": "rubies",
+          "score": 0.021753246753246754,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B00L16WHDU",
+          "rank": 10,
+          "title": "Disfraz Payaso Arlequín Adolescente Halloween - de 12 a 14 Años",
+          "brand": "christy's",
+          "score": 0.021012345679012345,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "38249",
+    "query": "estantes sin taladro habitacion",
+    "exact_top10": [
+      "B09BHVMCC3",
+      "B09B1RP7G1",
+      "B08BWTFMV4",
+      "B071X52JKQ",
+      "B07BH2442X",
+      "B094FWB6J5",
+      "B091T4NPSM",
+      "B06XKKSPGG",
+      "B082HHF983",
+      "B07S852KTG"
+    ],
+    "qdrant_exact_top10": [
+      "B09BHVMCC3",
+      "B09B1RP7G1",
+      "B08BWTFMV4",
+      "B071X52JKQ",
+      "B07BH2442X",
+      "B094FWB6J5",
+      "B091T4NPSM",
+      "B06XKKSPGG",
+      "B082HHF983",
+      "B07S852KTG"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.49828993591603116,
+        "recall@10": 0.11428571428571428,
+        "mrr@10": 1.0,
+        "judged_relevant": 35,
+        "unjudged_returned": 6,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.7059054020403313,
+        "recall@10": 0.17142857142857143,
+        "mrr@10": 1.0,
+        "judged_relevant": 35,
+        "unjudged_returned": 4,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.8899541168509599,
+        "recall@10": 0.2571428571428571,
+        "mrr@10": 1.0,
+        "judged_relevant": 35,
+        "unjudged_returned": 1,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B09B1RP7G1",
+          "rank": 1,
+          "title": "Lonvii Estantes Ducha sin Taladro Cesta Estanteria Baño Acero Inoxidable Cepillado Almacenamiento Organizador con Dos Ganchos",
+          "brand": "lonvii",
+          "score": 23.293481427054523,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B071X52JKQ",
+          "rank": 2,
+          "title": "mDesign AFFIXX Estantes de cocina para lavavajillas, estropajos, etc. – Estantería metálica de pared autoadhesiva – Balda para cocina sin taladro – Color: plateado",
+          "brand": "mdesign",
+          "score": 22.715202258912324,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B09BHVMCC3",
+          "rank": 3,
+          "title": "Yuforest-Estantería Flotantes Negro Baldas,Estante de Exhibición Colgante,Estantes Ducha Pared Sin Taladro para Baño,El diseño de Colgar en la Pared facilita el Almacenamiento de artículos",
+          "brand": "n/0",
+          "score": 21.281184583359124,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B00OXNEU5Q",
+          "rank": 4,
+          "title": "SONGMICS Set de 3 Estantes de Pared, Estantes Flotantes, 30/45/60 cm, Acabado Brillante, Decorativos, Creativos, para Habitación, Salón, Cocina, Pasillo, Capacidad de Carga de 15 kg, Blanco LWS66W",
+          "brand": "songmics",
+          "score": 19.24618488244326,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07J5CK31F",
+          "rank": 5,
+          "title": "Taladro Percutor, Meterk 850W Taladro Eléctrico de 3000 RPM, Martillo Taladro 2 Funciones en 1, con Mango Auxiliar Giratorio de 360°, Regulador de Profundidad y Portabrocas Sin llave",
+          "brand": "meterk",
+          "score": 14.985813169782931,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B099RS7S9P",
+          "rank": 6,
+          "title": "Bubuyun 100PCS Cuelga Cuadros Sin Taladro Ganchos Sin Taladro Ganchos de Pared Plásticos Gancho Cuadro Ganchos de Imagen Colgador Cuadros para Colgar Cuadros, Foto, Relojes o Espejos (5Tipos)",
+          "brand": "bubuyun",
+          "score": 14.984129568737911,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08Z3LRJ8B",
+          "rank": 7,
+          "title": "GERUIKE Estantes de baño+Jabonera con Soporte para Toallas de Mano Instalación de Estante de Estanterías para baño de Ducha Autoadhesivo Estantes para Ducha , Rectángulo sin taladrar Negro",
+          "brand": "geruike",
+          "score": 14.929411440541031,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07C2TM76Y",
+          "rank": 8,
+          "title": "TEENO taladro Percutor sin cable 21V+2 baterías de iones de litio+20 accesorios + guantes profesionales",
+          "brand": "teeno",
+          "score": 14.912310784924443,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07JHCZ1T4",
+          "rank": 9,
+          "title": "Flybiz 1650/min Taladro Atornillador 21V, Broca,Taladro sin cable con luces led, Velocidad ajustable Destornillador Eléctrico avanzado, con cargador y 2pcs batería 1.5 Ah",
+          "brand": "fly biz",
+          "score": 14.318397074798408,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07D9M468R",
+          "rank": 10,
+          "title": "VonHaus Taladro de Impacto máx. 20 V – 13 Brocas de Taladro, Batería y Cargador 2,0Ah con Función de Martillo – Portabrocas de Metal Sin Llave de 13 mm",
+          "brand": "vonhaus",
+          "score": 13.980434371337966,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B09BHVMCC3",
+          "rank": 1,
+          "title": "Yuforest-Estantería Flotantes Negro Baldas,Estante de Exhibición Colgante,Estantes Ducha Pared Sin Taladro para Baño,El diseño de Colgar en la Pared facilita el Almacenamiento de artículos",
+          "brand": "n/0",
+          "score": 0.8689156,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B09B1RP7G1",
+          "rank": 2,
+          "title": "Lonvii Estantes Ducha sin Taladro Cesta Estanteria Baño Acero Inoxidable Cepillado Almacenamiento Organizador con Dos Ganchos",
+          "brand": "lonvii",
+          "score": 0.8642109,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08BWTFMV4",
+          "rank": 3,
+          "title": "KES Estanteria Baño sin Taladro Baldas Pared sin Agujero con Orificio para el Cable del Cargador Estanterias Baño Adhesivas 2 Piezas Aluminio Plata, BSC410S15-P2",
+          "brand": "kes",
+          "score": 0.864022,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B071X52JKQ",
+          "rank": 4,
+          "title": "mDesign AFFIXX Estantes de cocina para lavavajillas, estropajos, etc. – Estantería metálica de pared autoadhesiva – Balda para cocina sin taladro – Color: plateado",
+          "brand": "mdesign",
+          "score": 0.8610971,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07BH2442X",
+          "rank": 5,
+          "title": "mDesign Estantería de baño sin taladro – Práctica estantería esquinera para ducha en metal y plástico – Organizador de baño extensible con toallero y 4 cestas para champú, gel, etc. – gris",
+          "brand": "mdesign",
+          "score": 0.85866094,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B094FWB6J5",
+          "rank": 6,
+          "title": "Cesta Ducha sin Taladro,Estanteria Ducha Plastico,Cesto Ropa de Lavandería Plegable,Cesta Almacenaje con Asa",
+          "brand": "pigpigfly",
+          "score": 0.8581946,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B091T4NPSM",
+          "rank": 7,
+          "title": "DUFU Estanteria Ducha de Esquina para Baño Sin Taladro Adhesivo No Daña Pared ​Estantería Ducha Baño SUS304 y ABS Inoxidable Organizador Estanteria de Baño Muebles Triángulo 2 Piezas Plata",
+          "brand": "dufu",
+          "score": 0.8581428,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B06XKKSPGG",
+          "rank": 8,
+          "title": "Angeles sin alas",
+          "brand": "",
+          "score": 0.85577047,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B082HHF983",
+          "rank": 9,
+          "title": "Estanterias de baño 110-310cm Estante de esquina telescópico para ducha 4 niveles, ABS + inoxidable",
+          "brand": "hapilife",
+          "score": 0.8533081,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07S852KTG",
+          "rank": 10,
+          "title": "HOGAR24 ES Base tapizada 150 x 190 Sin Patas, 5 Barras de Refuerzo. Tapizado 3D Color Gris + 4 válvulas de transpiración.",
+          "brand": "hogar24 es",
+          "score": 0.8521181,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B09B1RP7G1",
+          "rank": 1,
+          "title": "Lonvii Estantes Ducha sin Taladro Cesta Estanteria Baño Acero Inoxidable Cepillado Almacenamiento Organizador con Dos Ganchos",
+          "brand": "lonvii",
+          "score": 0.026784769962982548,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B09BHVMCC3",
+          "rank": 2,
+          "title": "Yuforest-Estantería Flotantes Negro Baldas,Estante de Exhibición Colgante,Estantes Ducha Pared Sin Taladro para Baño,El diseño de Colgar en la Pared facilita el Almacenamiento de artículos",
+          "brand": "n/0",
+          "score": 0.02671090294041114,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B071X52JKQ",
+          "rank": 3,
+          "title": "mDesign AFFIXX Estantes de cocina para lavavajillas, estropajos, etc. – Estantería metálica de pared autoadhesiva – Balda para cocina sin taladro – Color: plateado",
+          "brand": "mdesign",
+          "score": 0.026108870967741934,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08BWTFMV4",
+          "rank": 4,
+          "title": "KES Estanteria Baño sin Taladro Baldas Pared sin Agujero con Orificio para el Cable del Cargador Estanterias Baño Adhesivas 2 Piezas Aluminio Plata, BSC410S15-P2",
+          "brand": "kes",
+          "score": 0.023998015873015872,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B094FWB6J5",
+          "rank": 5,
+          "title": "Cesta Ducha sin Taladro,Estanteria Ducha Plastico,Cesto Ropa de Lavandería Plegable,Cesta Almacenaje con Asa",
+          "brand": "pigpigfly",
+          "score": 0.023593073593073596,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07BH2442X",
+          "rank": 6,
+          "title": "mDesign Estantería de baño sin taladro – Práctica estantería esquinera para ducha en metal y plástico – Organizador de baño extensible con toallero y 4 cestas para champú, gel, etc. – gris",
+          "brand": "mdesign",
+          "score": 0.02215544871794872,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07WLWYNF3",
+          "rank": 7,
+          "title": "Amazon Brand - Umi Estanteria Ducha Adhesivo Estante Baño sin Taladro Cesta Pared Estanteria Baño Estante Ducha Estanterias Aluminio Organizador, A4028BDF",
+          "brand": "umi",
+          "score": 0.022011336310546206,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B091T4NPSM",
+          "rank": 8,
+          "title": "DUFU Estanteria Ducha de Esquina para Baño Sin Taladro Adhesivo No Daña Pared ​Estantería Ducha Baño SUS304 y ABS Inoxidable Organizador Estanteria de Baño Muebles Triángulo 2 Piezas Plata",
+          "brand": "dufu",
+          "score": 0.021491029699984926,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08S3WZX4M",
+          "rank": 9,
+          "title": "Wopeite Estanteria Ducha Sin Taladro Estante Ducha Aluminio Estanteria Baño Ducha Adhesivo Estante de Baño Inoxidable Rectangular Negro",
+          "brand": "wopeite",
+          "score": 0.0213500515286843,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08Z3LRJ8B",
+          "rank": 10,
+          "title": "GERUIKE Estantes de baño+Jabonera con Soporte para Toallas de Mano Instalación de Estante de Estanterías para baño de Ducha Autoadhesivo Estantes para Ducha , Rectángulo sin taladrar Negro",
+          "brand": "geruike",
+          "score": 0.020937447593493207,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "43240",
+    "query": "funda ipad air 4 sin tapa",
+    "exact_top10": [
+      "B092VN3C4H",
+      "B08MJBJWLP",
+      "B08LZYZ1FJ",
+      "B08DKWQD8R",
+      "B08LVQPZQD",
+      "B08MQ42Z6P",
+      "B09BCW927H",
+      "B08L1XPVFD",
+      "B08KPYKNWZ",
+      "B08G42DW2L"
+    ],
+    "qdrant_exact_top10": [
+      "B092VN3C4H",
+      "B08MJBJWLP",
+      "B08LZYZ1FJ",
+      "B08DKWQD8R",
+      "B08LVQPZQD",
+      "B08MQ42Z6P",
+      "B09BCW927H",
+      "B08L1XPVFD",
+      "B08KPYKNWZ",
+      "B08G42DW2L"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 0.5601349715215992,
+        "recall@10": 0.2,
+        "mrr@10": 1.0,
+        "judged_relevant": 35,
+        "unjudged_returned": 2,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 0.9636452638863133,
+        "recall@10": 0.2857142857142857,
+        "mrr@10": 1.0,
+        "judged_relevant": 35,
+        "unjudged_returned": 0,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 0.9010362095152994,
+        "recall@10": 0.2857142857142857,
+        "mrr@10": 1.0,
+        "judged_relevant": 35,
+        "unjudged_returned": 0,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B08MSR1SJS",
+          "rank": 1,
+          "title": "ProCase Funda con Protector de Pantalla para Nuevo iPad Air 4 10,9\" 2020, Carcasa Delgada con Tapa Inteligente y Protector Vidrio Templado para iPad Air 4 Generación 2020 A2324/A2072/A2316/A2325-Rosa",
+          "brand": "procase",
+          "score": 33.13265111901465,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08GY7NPYN",
+          "rank": 2,
+          "title": "ProCase Funda para Nuevo iPad Air 4 10.9\" 2020 Modelo A2324 A2072 A2316 A2325, Carcasa Trasera Rígida Delgada con Tapa Inteligente para iPad Air 4.a Generación 10.9 Pulgadas Versión 2020 -Azul Marino",
+          "brand": "procase",
+          "score": 32.81975609488737,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08KTS1FZT",
+          "rank": 3,
+          "title": "KHOMO Funda iPad Air 4, 10.9 2020 Origami Smart Cover Tapa Delantera y Carcasa Semi Transparente Trasera Soporte Vertical y Horizontal - Negro",
+          "brand": "khomo",
+          "score": 31.259787576044825,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08DKWQD8R",
+          "rank": 4,
+          "title": "Eono by Amazon Funda Compatible con iPad Air 4 2020 de 10.9” [Funda Shell Trasera] [Mate Transparente][Funda Fina y Rígida] [Compatible con iPad Air 4] – Translúcida",
+          "brand": "eono",
+          "score": 29.421708885758388,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08LZYZ1FJ",
+          "rank": 5,
+          "title": "Ringke Fusion Compatible con Funda iPad Air 4 (2020) Transparente Fina Slim Carcasa Rigida, Parachoque TPU Funda para iPad Air 4 (10.9 Pulgadas) - Clear",
+          "brand": "ringke",
+          "score": 29.112199424932726,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08L6GSP7S",
+          "rank": 6,
+          "title": "Billionn Funda para iPad Air de 4a generación 2020 + protector de pantalla, iPad Air 4 10.9 pulgadas 2020 funda con soporte para lápices, funda inteligente, apagado automático, color morado",
+          "brand": "billionn",
+          "score": 28.173237469674973,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08Z76N379",
+          "rank": 7,
+          "title": "SmartDevil Funda para iPad Mini 4 2015, 7.9\" Funda para iPad Mini 4 Generacion con Auto Sueño/Estela, Delgado y Ligero Carcasa para iPad Mini 4 con Tapa Inteligente/Reverso Translúcido, Negro",
+          "brand": "smartdevil",
+          "score": 27.786634281601017,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07Q6KHDRX",
+          "rank": 8,
+          "title": "ProCase Funda Infantil iPad Mini 5 / Mini 4, Carcasa Niño Antigolpes con Asa Convertible Tapa de Soporte, Funda Bebé Ligera para iPad Mini 2019 5.a Generación/iPad Mini 4 2015 -Magenta",
+          "brand": "procase",
+          "score": 27.47137909593186,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B08DXHWQZC",
+          "rank": 9,
+          "title": "ZtotopCase Funda para iPad Air 4 10.9\" 2020/ iPad Pro 11 2018, Carcasa Trasera de Silicona Suave, con Portalápices, Negro",
+          "brand": "ztotopcase",
+          "score": 27.3639130469082,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07DWTB3MT",
+          "rank": 10,
+          "title": "ProCase Funda iPad 2 3 4 - Carcasa Folio Ligera Delgada con Tapa Inteligente Reverso Translúcido Esmerilado Soporte para 9,7\" Apple iPad 2/iPad 3/iPad 4 (Modelos Antiguos) –Negro",
+          "brand": "procase",
+          "score": 27.02005736770166,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B092VN3C4H",
+          "rank": 1,
+          "title": "AROYI Funda y Protector de Pantalla Compatible con iPad Air 4 Generación 2020 10,9 Pulgadas Carcasa y Soporte Pencil, Soporte Función Auto-Sueño/Estela Case PC Trasera Transparente, Menta Verde",
+          "brand": "aroyi",
+          "score": 0.8736522,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08MJBJWLP",
+          "rank": 2,
+          "title": "ULAK Funda Compatible para iPad Air 4, Carcasa para Pencil Función Despertador Automático Magnético y Sueño Smart Cubierta Trifold Soporte Caso para iPad Air 4a Generación 10,9 Pulgada - Flor de Menta",
+          "brand": "ulak",
+          "score": 0.8730459,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08LZYZ1FJ",
+          "rank": 3,
+          "title": "Ringke Fusion Compatible con Funda iPad Air 4 (2020) Transparente Fina Slim Carcasa Rigida, Parachoque TPU Funda para iPad Air 4 (10.9 Pulgadas) - Clear",
+          "brand": "ringke",
+          "score": 0.8710965,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08DKWQD8R",
+          "rank": 4,
+          "title": "Eono by Amazon Funda Compatible con iPad Air 4 2020 de 10.9” [Funda Shell Trasera] [Mate Transparente][Funda Fina y Rígida] [Compatible con iPad Air 4] – Translúcida",
+          "brand": "eono",
+          "score": 0.86849225,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08LVQPZQD",
+          "rank": 5,
+          "title": "INFILAND Funda Case para iPad Air 4 Generación,Cover Carcasa Resistente Antigolpes para iPad 10.9 Inch 2020,[Auto-Reposo/Activación Cubierta] [a Prueba de Golpes] [Ultra Delgada Estuche],Azul Oscuro",
+          "brand": "infiland",
+          "score": 0.8678474,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08MQ42Z6P",
+          "rank": 6,
+          "title": "INFILAND Funda Case para iPad Air 4 Generación,iPad 10.9 Inch 2020 Cover Soporte,[Auto-Reposo/Activación Cubierta] [Espalda translúcida mate] [Carcasa Ligera] [Ultra Delgada Estuche],Plateado",
+          "brand": "infiland",
+          "score": 0.86673665,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B09BCW927H",
+          "rank": 7,
+          "title": "Dadanism Funda Compatible con iPad Air 4 Generación iPad 10,9 Pulgadas 2020, Protector de de TPU Suave Ligero Colocación del Lápiz Función de Auto Estela/Sueño, Azul Claro",
+          "brand": "dadanism",
+          "score": 0.8643412,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08L1XPVFD",
+          "rank": 8,
+          "title": "MoKo Funda para iPad Air 4ta Generación 2020 iPad 10.9 2020 Tableta, [Admite Carga Inalámbrica Apple Pencil] Trasera Transparente Ultra Delgado Soporte Protectora Plegable Cubierta, Azul Claro",
+          "brand": "moko",
+          "score": 0.863885,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08KPYKNWZ",
+          "rank": 9,
+          "title": "INFILAND Funda Case para iPad Air 4 Generación,iPad 10.9 Inch 2020 Cover Soporte,[Auto-Reposo/Activación Cubierta] [Trasera Transparente] [Carcasa Ligera] [Ultra Delgada Estuche],(Menta Verde)",
+          "brand": "infiland",
+          "score": 0.86378384,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B08G42DW2L",
+          "rank": 10,
+          "title": "TiMOVO Funda Compatible con Nuevo iPad Air 4a Generación, iPad Air 10.9'' 2020, [Admitir Touch ID & Carga del iPencil] Delgada Carcasa Protectora de TPU Transparente con 4 Colchones de Aire, Claro",
+          "brand": "timovo",
+          "score": 0.8636545,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B08LZYZ1FJ",
+          "rank": 1,
+          "title": "Ringke Fusion Compatible con Funda iPad Air 4 (2020) Transparente Fina Slim Carcasa Rigida, Parachoque TPU Funda para iPad Air 4 (10.9 Pulgadas) - Clear",
+          "brand": "ringke",
+          "score": 0.025873015873015874,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08DKWQD8R",
+          "rank": 2,
+          "title": "Eono by Amazon Funda Compatible con iPad Air 4 2020 de 10.9” [Funda Shell Trasera] [Mate Transparente][Funda Fina y Rígida] [Compatible con iPad Air 4] – Translúcida",
+          "brand": "eono",
+          "score": 0.02578125,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08MJBJWLP",
+          "rank": 3,
+          "title": "ULAK Funda Compatible para iPad Air 4, Carcasa para Pencil Función Despertador Automático Magnético y Sueño Smart Cubierta Trifold Soporte Caso para iPad Air 4a Generación 10,9 Pulgada - Flor de Menta",
+          "brand": "ulak",
+          "score": 0.02503314184710561,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08L6GSP7S",
+          "rank": 4,
+          "title": "Billionn Funda para iPad Air de 4a generación 2020 + protector de pantalla, iPad Air 4 10.9 pulgadas 2020 funda con soporte para lápices, funda inteligente, apagado automático, color morado",
+          "brand": "billionn",
+          "score": 0.023737373737373738,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08MQ42Z6P",
+          "rank": 5,
+          "title": "INFILAND Funda Case para iPad Air 4 Generación,iPad 10.9 Inch 2020 Cover Soporte,[Auto-Reposo/Activación Cubierta] [Espalda translúcida mate] [Carcasa Ligera] [Ultra Delgada Estuche],Plateado",
+          "brand": "infiland",
+          "score": 0.023593073593073596,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08G42DW2L",
+          "rank": 6,
+          "title": "TiMOVO Funda Compatible con Nuevo iPad Air 4a Generación, iPad Air 10.9'' 2020, [Admitir Touch ID & Carga del iPencil] Delgada Carcasa Protectora de TPU Transparente con 4 Colchones de Aire, Claro",
+          "brand": "timovo",
+          "score": 0.023313492063492064,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B092VN3C4H",
+          "rank": 7,
+          "title": "AROYI Funda y Protector de Pantalla Compatible con iPad Air 4 Generación 2020 10,9 Pulgadas Carcasa y Soporte Pencil, Soporte Función Auto-Sueño/Estela Case PC Trasera Transparente, Menta Verde",
+          "brand": "aroyi",
+          "score": 0.023235547886108716,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08LVQPZQD",
+          "rank": 8,
+          "title": "INFILAND Funda Case para iPad Air 4 Generación,Cover Carcasa Resistente Antigolpes para iPad 10.9 Inch 2020,[Auto-Reposo/Activación Cubierta] [a Prueba de Golpes] [Ultra Delgada Estuche],Azul Oscuro",
+          "brand": "infiland",
+          "score": 0.023215940685820204,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B09BCW927H",
+          "rank": 9,
+          "title": "Dadanism Funda Compatible con iPad Air 4 Generación iPad 10,9 Pulgadas 2020, Protector de de TPU Suave Ligero Colocación del Lápiz Función de Auto Estela/Sueño, Azul Claro",
+          "brand": "dadanism",
+          "score": 0.02315322123559418,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B08KPYKNWZ",
+          "rank": 10,
+          "title": "INFILAND Funda Case para iPad Air 4 Generación,iPad 10.9 Inch 2020 Cover Soporte,[Auto-Reposo/Activación Cubierta] [Trasera Transparente] [Carcasa Ligera] [Ultra Delgada Estuche],(Menta Verde)",
+          "brand": "infiland",
+          "score": 0.02282608695652174,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  },
+  {
+    "query_id": "61533",
+    "query": "lentejas sin gluten",
+    "exact_top10": [
+      "B0837V9T36",
+      "B084BPS1LS",
+      "B01I5JVBZK",
+      "B01M31TMH8",
+      "B00WGOY7O8",
+      "B07QB8484Y",
+      "B07FNQ3DHK",
+      "B085WY78SG",
+      "B07BXN33GQ",
+      "B07RT1QP55"
+    ],
+    "qdrant_exact_top10": [
+      "B0837V9T36",
+      "B084BPS1LS",
+      "B01I5JVBZK",
+      "B01M31TMH8",
+      "B00WGOY7O8",
+      "B07QB8484Y",
+      "B07FNQ3DHK",
+      "B085WY78SG",
+      "B07BXN33GQ",
+      "B07RT1QP55"
+    ],
+    "exact_agreement_at_10": 1.0,
+    "ann_recall_at_10": 1.0,
+    "metrics": {
+      "bm25": {
+        "ndcg@10": 1.0,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 1.0,
+        "judged_relevant": 30,
+        "unjudged_returned": 0,
+        "returned": 10
+      },
+      "dense": {
+        "ndcg@10": 1.0,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 1.0,
+        "judged_relevant": 30,
+        "unjudged_returned": 0,
+        "returned": 10
+      },
+      "hybrid": {
+        "ndcg@10": 1.0,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 1.0,
+        "judged_relevant": 30,
+        "unjudged_returned": 0,
+        "returned": 10
+      }
+    },
+    "rankings": {
+      "bm25": [
+        {
+          "product_id": "B00WGOY7O8",
+          "rank": 1,
+          "title": "LITORAL Plato Preparado de Lentejas Riojana, Sin Gluten, 430g",
+          "brand": "litoral",
+          "score": 26.3201109801497,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07QB8484Y",
+          "rank": 2,
+          "title": "LITORAL Plato Preparado de Lentejas Riojana, Sin Gluten, 425g",
+          "brand": "litoral",
+          "score": 26.3201109801497,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B084BPS1LS",
+          "rank": 3,
+          "title": "Pasta sin gluten (de lentejas rojas) BIO 250 g - FABIJAŃSCY",
+          "brand": "fabijańscy",
+          "score": 26.092459517659012,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B01MSTVEZN",
+          "rank": 4,
+          "title": "LITORAL Lentejas Riojana - Plato Preparado de Lentejas Riojana Sin Gluten - Pack de 6x430 g",
+          "brand": "litoral",
+          "score": 25.934594462527002,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B0837V9T36",
+          "rank": 5,
+          "title": "Harina de lentejas rojas sin gluten BIO 450 g - PROBIO",
+          "brand": "probio 7",
+          "score": 24.961036624746612,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B01M31TMH8",
+          "rank": 6,
+          "title": "NaturGreen - Lentejas Rojas Bio, Agricultura Ecólogica, Sin Gluten, Sin Lactosa, Bajo Contenido en Sal, 500 G",
+          "brand": "naturgreen",
+          "score": 24.922091672559525,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07QB8484X",
+          "rank": 7,
+          "title": "LITORAL Super Alimentos Plato Preparado de Lentejas, Quinoa y Chía, Sin Gluten, 415g",
+          "brand": "litoral",
+          "score": 24.915568940060503,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B085WY78SG",
+          "rank": 8,
+          "title": "Latas de Lentejas Verdes orgánicos austríacos 6x400g sin gluten, de lentejas verde-marrón Laird, 100% de Austria orgánicos calidad extra 2,4kg",
+          "brand": "bio-leben",
+          "score": 24.721722366355447,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B01I5JVBZK",
+          "rank": 9,
+          "title": "LITORAL Hoy Legumbres Lentejas con su sofrito - Plato Preparado Sin Gluten - Pack de 5x435g",
+          "brand": "litoral",
+          "score": 24.50037389747235,
+          "score_kind": "bm25"
+        },
+        {
+          "product_id": "B07BXN33GQ",
+          "rank": 10,
+          "title": "Felicia - Fusilli - Pasta Hecha 100% de Harinas de Lentejas Rojas - Sin Gluten - Sin Huevo ni Leche - 250 Gramos",
+          "brand": "felicia",
+          "score": 24.47531798794635,
+          "score_kind": "bm25"
+        }
+      ],
+      "dense": [
+        {
+          "product_id": "B0837V9T36",
+          "rank": 1,
+          "title": "Harina de lentejas rojas sin gluten BIO 450 g - PROBIO",
+          "brand": "probio 7",
+          "score": 0.90997565,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B084BPS1LS",
+          "rank": 2,
+          "title": "Pasta sin gluten (de lentejas rojas) BIO 250 g - FABIJAŃSCY",
+          "brand": "fabijańscy",
+          "score": 0.90372694,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B01I5JVBZK",
+          "rank": 3,
+          "title": "LITORAL Hoy Legumbres Lentejas con su sofrito - Plato Preparado Sin Gluten - Pack de 5x435g",
+          "brand": "litoral",
+          "score": 0.9023695,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B01M31TMH8",
+          "rank": 4,
+          "title": "NaturGreen - Lentejas Rojas Bio, Agricultura Ecólogica, Sin Gluten, Sin Lactosa, Bajo Contenido en Sal, 500 G",
+          "brand": "naturgreen",
+          "score": 0.9000298,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B00WGOY7O8",
+          "rank": 5,
+          "title": "LITORAL Plato Preparado de Lentejas Riojana, Sin Gluten, 430g",
+          "brand": "litoral",
+          "score": 0.8866819,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07QB8484Y",
+          "rank": 6,
+          "title": "LITORAL Plato Preparado de Lentejas Riojana, Sin Gluten, 425g",
+          "brand": "litoral",
+          "score": 0.8847286,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07FNQ3DHK",
+          "rank": 7,
+          "title": "Casa Amella, Lentejas Ecológicas - 6 de 330gr",
+          "brand": "casa amella",
+          "score": 0.8831235,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B085WY78SG",
+          "rank": 8,
+          "title": "Latas de Lentejas Verdes orgánicos austríacos 6x400g sin gluten, de lentejas verde-marrón Laird, 100% de Austria orgánicos calidad extra 2,4kg",
+          "brand": "bio-leben",
+          "score": 0.8826922,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07BXN33GQ",
+          "rank": 9,
+          "title": "Felicia - Fusilli - Pasta Hecha 100% de Harinas de Lentejas Rojas - Sin Gluten - Sin Huevo ni Leche - 250 Gramos",
+          "brand": "felicia",
+          "score": 0.8824558,
+          "score_kind": "similarity"
+        },
+        {
+          "product_id": "B07RT1QP55",
+          "rank": 10,
+          "title": "Hero Solo Snack de Lentejas 50g",
+          "brand": "hero solo",
+          "score": 0.8823315,
+          "score_kind": "similarity"
+        }
+      ],
+      "hybrid": [
+        {
+          "product_id": "B084BPS1LS",
+          "rank": 1,
+          "title": "Pasta sin gluten (de lentejas rojas) BIO 250 g - FABIJAŃSCY",
+          "brand": "fabijańscy",
+          "score": 0.02644649257552483,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B0837V9T36",
+          "rank": 2,
+          "title": "Harina de lentejas rojas sin gluten BIO 450 g - PROBIO",
+          "brand": "probio 7",
+          "score": 0.02639344262295082,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B00WGOY7O8",
+          "rank": 3,
+          "title": "LITORAL Plato Preparado de Lentejas Riojana, Sin Gluten, 430g",
+          "brand": "litoral",
+          "score": 0.026040353089533418,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07QB8484Y",
+          "rank": 4,
+          "title": "LITORAL Plato Preparado de Lentejas Riojana, Sin Gluten, 425g",
+          "brand": "litoral",
+          "score": 0.025635386119257086,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B01M31TMH8",
+          "rank": 5,
+          "title": "NaturGreen - Lentejas Rojas Bio, Agricultura Ecólogica, Sin Gluten, Sin Lactosa, Bajo Contenido en Sal, 500 G",
+          "brand": "naturgreen",
+          "score": 0.02547348484848485,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B01I5JVBZK",
+          "rank": 6,
+          "title": "LITORAL Hoy Legumbres Lentejas con su sofrito - Plato Preparado Sin Gluten - Pack de 5x435g",
+          "brand": "litoral",
+          "score": 0.025293305728088335,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B085WY78SG",
+          "rank": 7,
+          "title": "Latas de Lentejas Verdes orgánicos austríacos 6x400g sin gluten, de lentejas verde-marrón Laird, 100% de Austria orgánicos calidad extra 2,4kg",
+          "brand": "bio-leben",
+          "score": 0.02426470588235294,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07FNQ3DHK",
+          "rank": 8,
+          "title": "Casa Amella, Lentejas Ecológicas - 6 de 330gr",
+          "brand": "casa amella",
+          "score": 0.023953150912106137,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B07BXN33GQ",
+          "rank": 9,
+          "title": "Felicia - Fusilli - Pasta Hecha 100% de Harinas de Lentejas Rojas - Sin Gluten - Sin Huevo ni Leche - 250 Gramos",
+          "brand": "felicia",
+          "score": 0.023778467908902694,
+          "score_kind": "rrf"
+        },
+        {
+          "product_id": "B01MSTVEZN",
+          "rank": 10,
+          "title": "LITORAL Lentejas Riojana - Plato Preparado de Lentejas Riojana Sin Gluten - Pack de 6x430 g",
+          "brand": "litoral",
+          "score": 0.023669763513513513,
+          "score_kind": "rrf"
+        }
+      ]
+    }
+  }
+]
