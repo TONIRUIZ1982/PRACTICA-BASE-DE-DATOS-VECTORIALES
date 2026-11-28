@@ -69,7 +69,7 @@ La entrega conserva los dos CSV ciegos y la configuración de referencia de 96 t
 
 El directorio de salida contiene los dos CSV ciegos, `metricas_desarrollo.json`, `configuracion_final.json`, `arquitectura.svg`, el informe PDF y la evidencia reproducible de datos, indexación, latencia, filtros, duplicados, errores y cambios. Los negativos del CSV de duplicados dejan vacío `matched_product_id`. No se incluyen etiquetas ciegas, pesos, credenciales ni volúmenes.
 
-**Procedencia:** Shopping Queries Dataset de Amazon Science (ESCI, Apache-2.0), seleccionado por PontIA. Véase `ATRIBUCION_DATOS.md` en los datos oficiales. Modelo: [intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), licencia MIT. Motor: [Qdrant](https://qdrant.tech/documentation/). La preparación técnica del proyecto contó con asistencia de IA; los resultados proceden de ejecuciones reales.
+**Procedencia:** Shopping Queries Dataset de Amazon Science (ESCI, Apache-2.0), seleccionado por PontIA. Véase `ATRIBUCION_DATOS.md` en los datos oficiales. Modelo: [intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), licencia MIT. Motor: [Qdrant](https://qdrant.tech/documentation/). He utilizado herramientas de IA como apoyo durante el desarrollo y la revisión del informe. Las cifras se obtuvieron ejecutando el código y están documentadas en `evidencias/`.
 
 ### Archivos de esta copia
 

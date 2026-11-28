@@ -25,4 +25,4 @@ Las pruebas de integración requieren Qdrant. El experimento aislado de truncami
 
 Los datos originales, entornos virtuales, cachés, pesos del modelo y volúmenes de Qdrant no se distribuyen. Para reproducir, utiliza el material de alumnado y su manifiesto, según las instrucciones. La atribución de los datos y modelos figura en [ATRIBUCION_DATOS.md](ENTREGA_AURUM_MARKET/ATRIBUCION_DATOS.md).
 
-Las predicciones ciegas quedan pendientes de la corrección externa. Las métricas de desarrollo, especialmente el ajuste de duplicados sobre 14 ejemplos, no demuestran generalización ni aseguran una calificación. La preparación técnica contó con asistencia de IA; las cifras documentadas proceden de ejecuciones reales.
+Las predicciones ciegas quedan pendientes de la corrección externa. Las métricas de desarrollo, especialmente el ajuste de duplicados sobre 14 ejemplos, no demuestran generalización ni aseguran una calificación. En el README y el informe se explica que se utilizaron herramientas de IA como apoyo durante el desarrollo y la revisión; las cifras proceden de ejecuciones registradas.

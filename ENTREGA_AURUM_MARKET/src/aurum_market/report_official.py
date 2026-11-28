@@ -322,8 +322,8 @@ def builder(folder, evidence_folder=None):
         "small",
     )
     p(
-        "La preparación técnica del proyecto y el informe contaron con asistencia de IA. "
-        "Los resultados proceden de la ejecución indicada en los artefactos.",
+        "He utilizado herramientas de IA como apoyo durante el desarrollo y la revisión del informe. "
+        "Las cifras de este documento proceden de las ejecuciones registradas en las evidencias.",
         "small",
     )
 
