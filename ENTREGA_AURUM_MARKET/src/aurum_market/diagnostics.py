@@ -70,8 +70,7 @@ def select_error_cases(rankings, diagnostics):
             )
             break
 
-    # These diagnostics were generated from E judgments and the exact ranking.
-    # A perfect ANN recall does not remove representation failures.
+    # La fidelidad ANN no descarta fallos de representación.
     by_query = {row["query"]: row for row in rankings}
     for failure in diagnostics:
         row = by_query.get(failure["query"])
