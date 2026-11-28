@@ -27,4 +27,4 @@ Los datos originales, las etiquetas reservadas, las cachés y los pesos no se in
 
 ## Procedencia
 
-Datos ESCI de Amazon Science; modelo `intfloat/multilingual-e5-small`; Qdrant como motor vectorial. Fuentes y licencias en [ATRIBUCION_DATOS.md](ENTREGA_AURUM_MARKET/ATRIBUCION_DATOS.md). Se utilizaron herramientas de IA como apoyo durante el desarrollo y la revisión del informe; las métricas provienen de ejecuciones documentadas.
+Datos ESCI de Amazon Science; modelo `intfloat/multilingual-e5-small`; Qdrant como motor vectorial. Fuentes y licencias en [ATRIBUCION_DATOS.md](ENTREGA_AURUM_MARKET/ATRIBUCION_DATOS.md). 
